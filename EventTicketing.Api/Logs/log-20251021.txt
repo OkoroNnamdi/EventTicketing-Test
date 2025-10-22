@@ -1,0 +1,375 @@
+[2025-10-21 00:01:34 INF] () Created role: Admin
+[2025-10-21 00:01:34 INF] () Created role: User
+[2025-10-21 00:01:34 INF] () Created Admin user: admin@eventticketing.com
+[2025-10-21 00:01:34 INF] () Created default user: user@eventticketing.com
+[2025-10-21 00:01:34 INF] () Starting EventTicketing API...
+[2025-10-21 00:01:35 INF] () Now listening on: https://localhost:7050
+[2025-10-21 00:01:35 INF] () Now listening on: http://localhost:5228
+[2025-10-21 00:01:35 INF] () Application started. Press Ctrl+C to shut down.
+[2025-10-21 00:01:35 INF] () Hosting environment: Development
+[2025-10-21 00:01:35 INF] () Content root path: C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api
+[2025-10-21 00:01:36 INF] (ff8c27ec-d26f-4488-8435-343a7207c356) HTTP GET /swagger/index.html responded 200 in 106.8402 ms
+[2025-10-21 00:01:37 INF] (c6fc0d67-33df-4408-a52c-2687269f0aa2) HTTP GET /swagger/v1/swagger.json responded 200 in 28.3931 ms
+[2025-10-21 00:01:43 INF] (0adb3be1-502c-4d94-85fb-515471cf860c) HTTP POST /api/Event/initialize responded 302 in 98.2742 ms
+[2025-10-21 00:01:43 INF] (3ef41ac6-34d2-4cc5-b4f6-124ca1c80016) HTTP GET /Account/Login responded 404 in 10.2692 ms
+[2025-10-21 00:02:14 INF] (4d8e3431-6053-4a5c-a135-2473092e80d3) HTTP GET /swagger/index.html responded 200 in 5.1260 ms
+[2025-10-21 00:02:15 INF] (95b9f5ac-5f90-4106-9fd6-760fe334c40a) HTTP GET /swagger/v1/swagger.json responded 200 in 23.1148 ms
+[2025-10-21 00:02:20 ERR] (47c729ab-b634-4a2f-adba-093540164684) HTTP POST /api/Event/initialize responded 500 in 242.0296 ms
+System.InvalidOperationException: Unable to resolve service for type 'EventTicketing.Core.Services.IEventService' while attempting to activate 'EventTicketing.Api.Controllers.EventController'.
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.ThrowHelperUnableToResolveService(Type type, Type requiredBy)
+   at lambda_method271(Closure, IServiceProvider, Object[])
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerFactoryProvider.<>c__DisplayClass6_0.<CreateControllerFactory>g__CreateController|0(ControllerContext controllerContext)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at EventTicketing.Api.Middleware.UserInfoLoggingMiddleware.InvokeAsync(HttpContext context)
+   at EventTicketing.Api.Middleware.CorrelationIdMiddleware.InvokeAsync(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+[2025-10-21 00:02:20 ERR] (47c729ab-b634-4a2f-adba-093540164684) An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: Unable to resolve service for type 'EventTicketing.Core.Services.IEventService' while attempting to activate 'EventTicketing.Api.Controllers.EventController'.
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.ThrowHelperUnableToResolveService(Type type, Type requiredBy)
+   at lambda_method271(Closure, IServiceProvider, Object[])
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerFactoryProvider.<>c__DisplayClass6_0.<CreateControllerFactory>g__CreateController|0(ControllerContext controllerContext)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at EventTicketing.Api.Middleware.UserInfoLoggingMiddleware.InvokeAsync(HttpContext context)
+   at EventTicketing.Api.Middleware.CorrelationIdMiddleware.InvokeAsync(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+[2025-10-21 00:05:38 INF] () Created role: Admin
+[2025-10-21 00:05:38 INF] () Created role: User
+[2025-10-21 00:05:38 INF] () Created Admin user: admin@eventticketing.com
+[2025-10-21 00:05:38 INF] () Created default user: user@eventticketing.com
+[2025-10-21 00:05:38 INF] () Starting EventTicketing API...
+[2025-10-21 00:05:39 INF] () Now listening on: https://localhost:7050
+[2025-10-21 00:05:39 INF] () Now listening on: http://localhost:5228
+[2025-10-21 00:05:39 INF] () Application started. Press Ctrl+C to shut down.
+[2025-10-21 00:05:39 INF] () Hosting environment: Development
+[2025-10-21 00:05:39 INF] () Content root path: C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api
+[2025-10-21 00:05:41 INF] (3bdc1dda-76ae-4235-b5a8-d303e62c1c1e) HTTP GET /swagger/index.html responded 200 in 143.0496 ms
+[2025-10-21 00:05:41 INF] (ab30e4bb-eb00-4df7-9426-43becb638f02) HTTP GET /swagger/v1/swagger.json responded 200 in 25.1296 ms
+[2025-10-21 00:05:48 INF] (e878126f-4614-452a-8d5d-13af62c295fb) HTTP POST /api/Event/initialize responded 400 in 323.3241 ms
+[2025-10-21 00:06:18 INF] (51b684e5-5313-4af4-aa2f-97eb8f2a9dad) HTTP POST /api/Event/book responded 302 in 28.4497 ms
+[2025-10-21 00:06:18 INF] (d5673064-8b0a-4314-989d-915f1358ae3a) HTTP GET /Account/Login responded 404 in 4.2233 ms
+[2025-10-21 00:07:25 INF] (34a357c6-4742-4934-b1e5-5b402f8c903a) HTTP GET /swagger/index.html responded 200 in 5.8376 ms
+[2025-10-21 00:07:26 INF] (e30fd2d9-bd63-4473-b3e4-098fa29d1a26) HTTP GET /swagger/v1/swagger.json responded 200 in 23.2625 ms
+[2025-10-21 00:07:35 INF] (997c9c6d-5f5f-4c95-8599-e402c09b5792) HTTP POST /api/Event/initialize responded 302 in 7.0365 ms
+[2025-10-21 00:07:35 INF] (272270bc-6e3d-4bca-a74a-fe0b5e70d247) HTTP GET /Account/Login responded 404 in 0.3843 ms
+[2025-10-21 08:07:11 INF] () Created role: Admin
+[2025-10-21 08:07:11 INF] () Created role: User
+[2025-10-21 08:07:11 INF] () Created Admin user: admin@eventticketing.com
+[2025-10-21 08:07:11 INF] () Created default user: user@eventticketing.com
+[2025-10-21 08:07:11 INF] () Starting EventTicketing API...
+[2025-10-21 08:07:11 INF] () Now listening on: https://localhost:7050
+[2025-10-21 08:07:11 INF] () Now listening on: http://localhost:5228
+[2025-10-21 08:07:11 INF] () Application started. Press Ctrl+C to shut down.
+[2025-10-21 08:07:11 INF] () Hosting environment: Development
+[2025-10-21 08:07:11 INF] () Content root path: C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api
+[2025-10-21 08:07:14 INF] (e0970683-7b9c-4849-937c-b88c94f5046e) HTTP GET /swagger/index.html responded 200 in 73.1187 ms
+[2025-10-21 08:07:14 INF] (12829ddf-fffc-4f92-a423-e470e71cf8d8) HTTP GET /swagger/v1/swagger.json responded 200 in 12.6455 ms
+[2025-10-21 08:07:46 INF] (f81ff9b1-5f9a-4bdf-852f-a86de0ad8052) HTTP POST /api/Event/book responded 302 in 33.6621 ms
+[2025-10-21 08:07:46 INF] (1b5a7701-4197-4d20-a612-838099602b16) HTTP GET /Account/Login responded 404 in 3.9368 ms
+[2025-10-21 08:13:51 INF] () Created role: Admin
+[2025-10-21 08:13:51 INF] () Created role: User
+[2025-10-21 08:13:52 INF] () Created Admin user: admin@eventticketing.com
+[2025-10-21 08:13:52 INF] () Created default user: user@eventticketing.com
+[2025-10-21 08:13:52 INF] () Starting EventTicketing API...
+[2025-10-21 08:13:52 INF] () Now listening on: https://localhost:7050
+[2025-10-21 08:13:52 INF] () Now listening on: http://localhost:5228
+[2025-10-21 08:13:52 INF] () Application started. Press Ctrl+C to shut down.
+[2025-10-21 08:13:52 INF] () Hosting environment: Development
+[2025-10-21 08:13:52 INF] () Content root path: C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api
+[2025-10-21 08:13:54 INF] (f273138e-b259-4ce1-b32b-344b3a5a066f) HTTP GET /swagger/index.html responded 200 in 88.7133 ms
+[2025-10-21 08:13:54 INF] (7143e94f-780f-471c-8a7c-a4bee68985c8) HTTP GET /swagger/v1/swagger.json responded 200 in 13.2057 ms
+[2025-10-21 08:15:30 INF] (f941c736-c56b-40cb-ba19-6f28aab97170) HTTP POST /api/Event/book responded 302 in 31.0667 ms
+[2025-10-21 08:15:30 INF] (ad7000e6-2c02-4883-afac-0e139a278d27) HTTP GET /Account/Login responded 404 in 2.0486 ms
+[2025-10-21 08:18:08 INF] () Created role: Admin
+[2025-10-21 08:18:08 INF] () Created role: User
+[2025-10-21 08:18:08 INF] () Created Admin user: admin@eventticketing.com
+[2025-10-21 08:18:08 INF] () Created default user: user@eventticketing.com
+[2025-10-21 08:18:08 INF] () Starting EventTicketing API...
+[2025-10-21 08:18:09 INF] () Now listening on: https://localhost:7050
+[2025-10-21 08:18:09 INF] () Now listening on: http://localhost:5228
+[2025-10-21 08:18:09 INF] () Application started. Press Ctrl+C to shut down.
+[2025-10-21 08:18:09 INF] () Hosting environment: Development
+[2025-10-21 08:18:09 INF] () Content root path: C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api
+[2025-10-21 08:18:10 INF] (35b931d2-a5aa-4967-9d5d-07783937fee3) HTTP GET /swagger/index.html responded 200 in 74.2921 ms
+[2025-10-21 08:18:10 INF] (a0ec1ff3-ca71-479c-bb66-115d3f3c4f58) HTTP GET /swagger/v1/swagger.json responded 200 in 16.8133 ms
+[2025-10-21 08:52:04 INF] () Created role: Admin
+[2025-10-21 08:52:04 INF] () Created role: User
+[2025-10-21 08:52:04 INF] () Created Admin user: admin@eventticketing.com
+[2025-10-21 08:52:04 INF] () Created default user: user@eventticketing.com
+[2025-10-21 08:52:04 INF] () Starting EventTicketing API...
+[2025-10-21 08:52:05 INF] () Now listening on: https://localhost:7050
+[2025-10-21 08:52:05 INF] () Now listening on: http://localhost:5228
+[2025-10-21 08:52:05 INF] () Application started. Press Ctrl+C to shut down.
+[2025-10-21 08:52:05 INF] () Hosting environment: Development
+[2025-10-21 08:52:05 INF] () Content root path: C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api
+[2025-10-21 08:52:07 INF] (f305bbb3-057e-468d-8b54-87ca81eb7732) HTTP GET /swagger/index.html responded 200 in 75.6732 ms
+[2025-10-21 08:52:07 INF] (682d5c55-1c9a-4e55-97fd-06da0109803f) HTTP GET /swagger/v1/swagger.json responded 200 in 13.2157 ms
+[2025-10-21 08:58:17 INF] () Starting EventTicketing API...
+[2025-10-21 08:58:17 INF] () Now listening on: https://localhost:7050
+[2025-10-21 08:58:17 INF] () Now listening on: http://localhost:5228
+[2025-10-21 08:58:17 INF] () Application started. Press Ctrl+C to shut down.
+[2025-10-21 08:58:17 INF] () Hosting environment: Development
+[2025-10-21 08:58:17 INF] () Content root path: C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api
+[2025-10-21 08:58:19 INF] (257d012e-7917-4263-98da-394981505a54) HTTP GET /swagger/index.html responded 200 in 69.0187 ms
+[2025-10-21 08:58:19 INF] (6cbc3080-be04-4a94-b01a-2f85a6a79471) HTTP GET /swagger/v1/swagger.json responded 200 in 16.5300 ms
+[2025-10-21 08:59:01 INF] (44d30940-9b23-4cb2-ad6d-53b01d387372) Attempting to register user okoro
+[2025-10-21 08:59:03 INF] (44d30940-9b23-4cb2-ad6d-53b01d387372) User okoro registered successfully with role Admin
+[2025-10-21 08:59:06 INF] (44d30940-9b23-4cb2-ad6d-53b01d387372) HTTP POST /api/Auth/register responded 200 in 8684.9548 ms
+[2025-10-21 08:59:46 INF] (febee500-16c2-4f65-8e35-2800bab2c637) Attempting login for okoronnamdi4044@gmail.com
+[2025-10-21 08:59:46 WRN] (febee500-16c2-4f65-8e35-2800bab2c637) Invalid login attempt for okoronnamdi4044@gmail.com
+[2025-10-21 08:59:46 ERR] (febee500-16c2-4f65-8e35-2800bab2c637) HTTP POST /api/Auth/login responded 500 in 208.9947 ms
+System.UnauthorizedAccessException: Invalid email or password.
+   at EventTicketing.Core.Services.AuthService.LoginAsync(LoginRequest request) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Core\Services\AuthService.cs:line 145
+   at EventTicketing.Api.Controllers.AuthController.Login(LoginRequest request) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api\Controllers\AuthController.cs:line 29
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at EventTicketing.Api.Middleware.UserInfoLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api\Middleware\UserInfoLoggingMiddleware.cs:line 25
+   at EventTicketing.Api.Middleware.CorrelationIdMiddleware.InvokeAsync(HttpContext context) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api\Middleware\CorrelationIdMiddleware.cs:line 29
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+[2025-10-21 08:59:46 ERR] (febee500-16c2-4f65-8e35-2800bab2c637) An unhandled exception has occurred while executing the request.
+System.UnauthorizedAccessException: Invalid email or password.
+   at EventTicketing.Core.Services.AuthService.LoginAsync(LoginRequest request) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Core\Services\AuthService.cs:line 145
+   at EventTicketing.Api.Controllers.AuthController.Login(LoginRequest request) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api\Controllers\AuthController.cs:line 29
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at EventTicketing.Api.Middleware.UserInfoLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api\Middleware\UserInfoLoggingMiddleware.cs:line 25
+   at EventTicketing.Api.Middleware.CorrelationIdMiddleware.InvokeAsync(HttpContext context) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api\Middleware\CorrelationIdMiddleware.cs:line 29
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+[2025-10-21 09:09:04 INF] () Starting EventTicketing API...
+[2025-10-21 09:09:04 INF] () Now listening on: https://localhost:7050
+[2025-10-21 09:09:04 INF] () Now listening on: http://localhost:5228
+[2025-10-21 09:09:05 INF] () Application started. Press Ctrl+C to shut down.
+[2025-10-21 09:09:05 INF] () Hosting environment: Development
+[2025-10-21 09:09:05 INF] () Content root path: C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api
+[2025-10-21 09:09:06 INF] (9d80c276-f543-4417-a8ef-54b54e4e030c) HTTP GET /swagger/index.html responded 200 in 68.1716 ms
+[2025-10-21 09:09:06 INF] (39307f64-7420-47c2-8ced-b6349d0369a6) HTTP GET /swagger/v1/swagger.json responded 200 in 25.6957 ms
+[2025-10-21 09:09:55 INF] (f9c1d61c-ce80-418b-bd1e-0eba206a448c) Attempting to register user with email: okoronnamdi4044@gmail.com
+[2025-10-21 09:09:58 INF] (f9c1d61c-ce80-418b-bd1e-0eba206a448c) User okoronnamdi4044@gmail.com registered successfully with role Admin
+[2025-10-21 09:10:04 INF] (f9c1d61c-ce80-418b-bd1e-0eba206a448c) HTTP POST /api/Auth/register responded 200 in 11218.1712 ms
+[2025-10-21 09:10:27 INF] (d569bf13-9ee1-4b51-ae09-b83674ec2466) Attempting login for okoronnamdi4044@gmail.com
+[2025-10-21 09:10:27 INF] (d569bf13-9ee1-4b51-ae09-b83674ec2466) Login successful for okoronnamdi4044@gmail.com
+[2025-10-21 09:10:27 INF] (d569bf13-9ee1-4b51-ae09-b83674ec2466) HTTP POST /api/Auth/login responded 200 in 131.1402 ms
+[2025-10-21 09:11:05 INF] (e2fc561b-3d4e-4779-be6f-4471dd2c047e) HTTP POST /api/Event/initialize responded 302 in 19.0500 ms
+[2025-10-21 09:11:05 INF] (452fe8b2-111e-4919-9d90-fd3019f7f9a8) HTTP GET /Account/Login responded 404 in 0.3901 ms
+[2025-10-21 09:11:12 INF] (2f705f6e-d7aa-4493-aea4-e210b12f02d4) HTTP POST /api/Event/book responded 302 in 3.6472 ms
+[2025-10-21 09:11:12 INF] (2ec89e0d-c627-4e75-8a90-b6e75cab036e) HTTP GET /Account/Login responded 404 in 0.5001 ms
+[2025-10-21 09:18:15 INF] () Starting EventTicketing API...
+[2025-10-21 09:18:15 INF] () Now listening on: https://localhost:7050
+[2025-10-21 09:18:15 INF] () Now listening on: http://localhost:5228
+[2025-10-21 09:18:15 INF] () Application started. Press Ctrl+C to shut down.
+[2025-10-21 09:18:15 INF] () Hosting environment: Development
+[2025-10-21 09:18:15 INF] () Content root path: C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api
+[2025-10-21 09:18:17 INF] (e1ac811b-b690-4811-9b41-893025c5f03d) HTTP GET /swagger/index.html responded 200 in 73.6386 ms
+[2025-10-21 09:18:17 INF] (82e1cf7c-6997-4979-a5eb-21900550fbb0) HTTP GET /swagger/v1/swagger.json responded 200 in 10.8704 ms
+[2025-10-21 09:18:28 INF] (6e7738a6-a2f3-4cf9-89a7-7aaa059962bd) HTTP POST /api/Event/initialize responded 302 in 39.5929 ms
+[2025-10-21 09:18:28 INF] (212f42c9-b7c1-48d6-a079-fdf98b4c3219) HTTP GET /Account/Login responded 404 in 2.3610 ms
+[2025-10-21 09:20:03 INF] () Starting EventTicketing API...
+[2025-10-21 09:20:03 INF] () Now listening on: https://localhost:7050
+[2025-10-21 09:20:03 INF] () Now listening on: http://localhost:5228
+[2025-10-21 09:20:03 INF] () Application started. Press Ctrl+C to shut down.
+[2025-10-21 09:20:03 INF] () Hosting environment: Development
+[2025-10-21 09:20:03 INF] () Content root path: C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api
+[2025-10-21 09:20:05 INF] (3a625035-d6a8-4b27-9b04-a64806947776) HTTP GET /swagger/index.html responded 200 in 92.9026 ms
+[2025-10-21 09:20:05 INF] (580f6891-4b1e-4ea2-916b-5f8cc81faf91) HTTP GET /swagger/v1/swagger.json responded 200 in 17.8779 ms
+[2025-10-21 09:20:12 INF] (cbccd657-2ad2-49bb-b7db-5b470161d070) HTTP POST /api/Event/book responded 302 in 43.3086 ms
+[2025-10-21 09:20:12 INF] (80ebc2e2-b989-491e-8d8b-0027cd098912) HTTP GET /Account/Login responded 404 in 4.0345 ms
+[2025-10-21 09:34:14 INF] () Starting EventTicketing API...
+[2025-10-21 09:34:14 INF] () Now listening on: http://localhost:5228
+[2025-10-21 09:34:14 INF] () Application started. Press Ctrl+C to shut down.
+[2025-10-21 09:34:14 INF] () Hosting environment: Development
+[2025-10-21 09:34:14 INF] () Content root path: C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api
+[2025-10-21 09:34:45 INF] (3e6e7dfc-63be-4621-a349-b1de45317a4c) HTTP GET / responded 404 in 26.8543 ms
+[2025-10-21 09:40:39 INF] () Starting EventTicketing API...
+[2025-10-21 09:40:39 ERR] () Hosting failed to start
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5228: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindAsync(ListenOptions[] listenOptions, AddressBindContext context, Func`2 useHttps, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+[2025-10-21 09:40:39 FTL] () Application startup failed
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5228: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindAsync(ListenOptions[] listenOptions, AddressBindContext context, Func`2 useHttps, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+   at Microsoft.Extensions.Hosting.Internal.Host.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.RunAsync(IHost host, CancellationToken token)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.RunAsync(IHost host, CancellationToken token)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.Run(IHost host)
+   at Program.<Main>$(String[] args) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api\Program.cs:line 71
+[2025-10-21 09:53:46 INF] () Now listening on: http://localhost:5228
+[2025-10-21 09:53:46 INF] () Application started. Press Ctrl+C to shut down.
+[2025-10-21 09:53:46 INF] () Hosting environment: Development
+[2025-10-21 09:53:46 INF] () Content root path: C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api
+[2025-10-21 09:54:39 INF] (75ff45e1-805b-4cd9-93d6-13afa46af9f1) HTTP GET / responded 302 in 32.4658 ms
+[2025-10-21 09:54:39 INF] (d05543d4-cc2e-4341-bdc9-d92384a9654e) HTTP GET /swagger responded 301 in 3.7073 ms
+[2025-10-21 09:54:39 INF] (db0593d0-46bb-4ead-9bc7-ddc6e1a58364) HTTP GET /swagger/index.html responded 200 in 69.7663 ms
+[2025-10-21 09:54:39 INF] (73778b53-a79e-4459-8e11-1410a4ee180c) HTTP GET /swagger/swagger-ui-standalone-preset.js responded 200 in 14.9784 ms
+[2025-10-21 09:54:39 INF] (c41afb34-29e1-46a3-81a0-bf8d6ed3309b) HTTP GET /swagger/swagger-ui.css responded 200 in 15.0829 ms
+[2025-10-21 09:54:39 INF] (0ee2c8f4-b3f8-4cb5-88ee-d6606916072c) HTTP GET /swagger/swagger-ui-bundle.js responded 200 in 38.1460 ms
+[2025-10-21 09:54:39 INF] (66f20b54-013a-4f22-8e0f-1a9609ac0e7f) HTTP GET /swagger/favicon-32x32.png responded 200 in 0.5103 ms
+[2025-10-21 09:54:40 INF] (24146ac2-63c4-4769-8633-40efc535a168) HTTP GET /swagger/v1/swagger.json responded 200 in 82.0124 ms
+[2025-10-21 09:54:52 INF] (04f860c7-3f32-486c-8046-7d28cd176bf0) HTTP POST /api/Event/initialize responded 302 in 10.4840 ms
+[2025-10-21 09:54:52 INF] (0c1e67ed-b9e4-4a8f-8a54-554509c344fd) HTTP GET /Account/Login responded 404 in 1.3281 ms
+[2025-10-21 09:55:16 INF] (0ba2237c-75ed-4fcc-a514-7188052d7c28) HTTP GET / responded 302 in 0.6318 ms
+[2025-10-21 09:55:16 INF] (e29d52c1-5bc3-4112-8ef8-16ac9da81947) HTTP GET /swagger/index.html responded 200 in 0.5979 ms
+[2025-10-21 09:56:21 INF] () Now listening on: https://localhost:7050
+[2025-10-21 09:56:21 INF] () Now listening on: http://localhost:5228
+[2025-10-21 09:56:21 INF] () Application started. Press Ctrl+C to shut down.
+[2025-10-21 09:56:21 INF] () Hosting environment: Development
+[2025-10-21 09:56:21 INF] () Content root path: C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api
+[2025-10-21 09:56:23 INF] (7eb60480-e926-4364-b368-fed6b6fb792d) HTTP GET /swagger/index.html responded 200 in 82.4394 ms
+[2025-10-21 09:56:24 INF] (7c874531-4482-4394-923d-b4f191a29af1) HTTP GET /swagger/v1/swagger.json responded 200 in 13.9040 ms
+[2025-10-21 09:56:29 INF] (6aaa742b-63f4-4c9a-ad24-51fbcf17b8b9) HTTP POST /api/Event/initialize responded 302 in 32.6083 ms
+[2025-10-21 09:56:29 INF] (aa047833-3bbe-4cc1-a705-3317aeb15606) HTTP GET /Account/Login responded 404 in 2.3680 ms
+[2025-10-21 09:57:07 INF] () Now listening on: https://localhost:7050
+[2025-10-21 09:57:07 INF] () Now listening on: http://localhost:5228
+[2025-10-21 09:57:08 INF] () Application started. Press Ctrl+C to shut down.
+[2025-10-21 09:57:08 INF] () Hosting environment: Development
+[2025-10-21 09:57:08 INF] () Content root path: C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api
+[2025-10-21 09:57:09 INF] (3c31de3e-3631-45c1-8a3f-619cfe9108ec) HTTP GET /swagger/index.html responded 200 in 108.2038 ms
+[2025-10-21 09:57:09 INF] (16ac3f2d-6144-4f39-aa61-c18bd8e11412) HTTP GET /swagger/v1/swagger.json responded 200 in 13.3375 ms
+[2025-10-21 09:57:17 INF] (f7412fbd-41e7-4acc-8f38-34eee8aac429) Book request: Event="3fa85f64-5717-4562-b3fc-2c963f66afa6", User=string
+[2025-10-21 09:57:17 WRN] (f7412fbd-41e7-4acc-8f38-34eee8aac429) Book failed: Event "3fa85f64-5717-4562-b3fc-2c963f66afa6" not found
+[2025-10-21 09:57:17 INF] (f7412fbd-41e7-4acc-8f38-34eee8aac429) HTTP POST /api/Event/book responded 200 in 329.8684 ms
+[2025-10-21 09:57:35 INF] (c8bfb78d-2364-4ceb-99c4-95d66eb3410a) HTTP POST /api/Event/initialize responded 400 in 32.3625 ms
+[2025-10-21 10:29:16 INF] () Now listening on: https://localhost:7050
+[2025-10-21 10:29:16 INF] () Now listening on: http://localhost:5228
+[2025-10-21 10:29:16 INF] () Application started. Press Ctrl+C to shut down.
+[2025-10-21 10:29:16 INF] () Hosting environment: Development
+[2025-10-21 10:29:16 INF] () Content root path: C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api
+[2025-10-21 10:29:19 INF] (27ee79ec-6579-4812-b9c2-b7c5afc6e241) HTTP GET /swagger/index.html responded 200 in 278.1867 ms
+[2025-10-21 10:29:20 INF] (df33f728-fd69-40b8-a19a-6fb8db72ebb8) HTTP GET /swagger/v1/swagger.json responded 200 in 57.0657 ms
+[2025-10-21 10:29:29 INF] (c3d0f05a-7abd-42cf-b2ee-bdae4df813b3) HTTP GET /api/Event/test-auth responded 302 in 89.0838 ms
+[2025-10-21 10:29:29 INF] (f3f816ab-2836-47d3-b00c-4a3b1eddcc76) HTTP GET /Account/Login responded 404 in 9.6082 ms
+[2025-10-21 10:41:52 INF] () Created role: Admin
+[2025-10-21 10:41:52 INF] () Created role: User
+[2025-10-21 10:41:52 INF] () Created Admin user: admin@eventticketing.com
+[2025-10-21 10:41:52 INF] () Created default user: user@eventticketing.com
+[2025-10-21 10:41:53 INF] () Now listening on: https://localhost:7050
+[2025-10-21 10:41:53 INF] () Now listening on: http://localhost:5228
+[2025-10-21 10:41:53 INF] () Application started. Press Ctrl+C to shut down.
+[2025-10-21 10:41:53 INF] () Hosting environment: Development
+[2025-10-21 10:41:53 INF] () Content root path: C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api
+[2025-10-21 10:41:55 INF] (4d9b764a-0604-40dd-9900-2365fac58587) HTTP GET /swagger/index.html responded 200 in 149.8787 ms
+[2025-10-21 10:41:55 INF] (9076e3bd-5200-4f6f-b44e-6ec74914e12d) HTTP GET /swagger/v1/swagger.json responded 200 in 40.0374 ms
+[2025-10-21 10:42:06 INF] (11bd9918-b56c-486a-8b02-c00541195207) HTTP GET /api/Event/test-auth responded 302 in 141.4798 ms
+[2025-10-21 10:42:06 INF] (f35544bb-3446-4c50-a0ba-7d89e49c93c0) HTTP GET /Account/Login responded 404 in 9.6616 ms
+[2025-10-21 10:50:21 INF] () Created role: Admin
+[2025-10-21 10:50:21 INF] () Created role: User
+[2025-10-21 10:50:21 INF] () Created Admin user: admin@eventticketing.com
+[2025-10-21 10:50:21 INF] () Created default user: user@eventticketing.com
+[2025-10-21 10:50:22 INF] () Now listening on: https://localhost:7050
+[2025-10-21 10:50:22 INF] () Now listening on: http://localhost:5228
+[2025-10-21 10:50:22 INF] () Application started. Press Ctrl+C to shut down.
+[2025-10-21 10:50:22 INF] () Hosting environment: Development
+[2025-10-21 10:50:22 INF] () Content root path: C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api
+[2025-10-21 10:50:24 INF] (85dc146e-80aa-4f11-acdd-1e9327fac9d4) HTTP GET /swagger/index.html responded 200 in 103.8365 ms
+[2025-10-21 10:50:24 INF] (527553f5-5a2f-4a74-ad95-590d2bc0691e) HTTP GET /swagger/v1/swagger.json responded 200 in 28.8788 ms
+[2025-10-21 10:50:35 INF] (69566ba3-4af2-4510-be00-06b6c9d950be) HTTP GET /api/Event/test-auth responded 302 in 135.9387 ms
+[2025-10-21 10:50:35 INF] (1b0e9787-d47b-4f7d-9e3d-6e4b81404de4) HTTP GET /Account/Login responded 404 in 9.5898 ms
+[2025-10-21 10:54:29 INF] () Created role: Admin
+[2025-10-21 10:54:29 INF] () Created role: User
+[2025-10-21 10:54:29 INF] () Created Admin user: admin@eventticketing.com
+[2025-10-21 10:54:29 INF] () Created default user: user@eventticketing.com
+[2025-10-21 10:54:30 INF] () Now listening on: https://localhost:7050
+[2025-10-21 10:54:30 INF] () Now listening on: http://localhost:5228
+[2025-10-21 10:54:30 INF] () Application started. Press Ctrl+C to shut down.
+[2025-10-21 10:54:30 INF] () Hosting environment: Development
+[2025-10-21 10:54:30 INF] () Content root path: C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api
+[2025-10-21 10:54:31 INF] (e7473bbc-8a76-4102-a634-d6bf36ada25c) HTTP GET /swagger/index.html responded 200 in 110.0832 ms
+[2025-10-21 10:54:32 INF] (9fe4aa73-2ea4-4840-bf04-8f3913d55770) HTTP GET /swagger/v1/swagger.json responded 200 in 29.4149 ms
+[2025-10-21 10:55:53 INF] () Created role: Admin
+[2025-10-21 10:55:53 INF] () Created role: User
+[2025-10-21 10:55:53 INF] () Created Admin user: admin@eventticketing.com
+[2025-10-21 10:55:54 INF] () Created default user: user@eventticketing.com
+[2025-10-21 10:55:54 INF] () Now listening on: https://localhost:7050
+[2025-10-21 10:55:54 INF] () Now listening on: http://localhost:5228
+[2025-10-21 10:55:54 INF] () Application started. Press Ctrl+C to shut down.
+[2025-10-21 10:55:54 INF] () Hosting environment: Development
+[2025-10-21 10:55:54 INF] () Content root path: C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api
+[2025-10-21 10:55:56 INF] (e9c8eead-0063-4b43-8905-3721c212dd96) HTTP GET /swagger/index.html responded 200 in 103.0982 ms
+[2025-10-21 10:55:56 INF] (110f322d-6c1d-4026-a585-84138d684571) HTTP GET /swagger/v1/swagger.json responded 200 in 23.8748 ms
+[2025-10-21 10:56:07 INF] (37e07e01-e1b7-4ee4-a87e-acddab301c11) HTTP POST /api/Ticket/initialize responded 302 in 150.2935 ms
+[2025-10-21 10:56:07 INF] (1e2d4c30-dae7-4f02-aa1b-a373d6cb84a2) HTTP GET /Account/Login responded 404 in 11.7011 ms

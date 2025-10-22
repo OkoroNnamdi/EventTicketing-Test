@@ -1,0 +1,342 @@
+[2025-10-22 08:42:37 INF] () Created role: Admin
+[2025-10-22 08:42:37 INF] () Created role: User
+[2025-10-22 08:42:37 INF] () Created Admin user: admin@eventticketing.com
+[2025-10-22 08:42:37 INF] () Created default user: user@eventticketing.com
+[2025-10-22 08:42:38 INF] () Now listening on: https://localhost:7050
+[2025-10-22 08:42:38 INF] () Now listening on: http://localhost:5228
+[2025-10-22 08:42:38 INF] () Application started. Press Ctrl+C to shut down.
+[2025-10-22 08:42:38 INF] () Hosting environment: Development
+[2025-10-22 08:42:38 INF] () Content root path: C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api
+[2025-10-22 08:42:40 INF] (6c01965b-15b3-4ee6-b71c-5987398e0de1) HTTP GET /swagger/index.html responded 200 in 86.4753 ms
+[2025-10-22 08:42:40 INF] (b5bed359-e349-4d79-b66c-c1809cefe0f2) HTTP GET /swagger/v1/swagger.json responded 200 in 15.4210 ms
+[2025-10-22 08:43:24 INF] () Created role: Admin
+[2025-10-22 08:43:24 INF] () Created role: User
+[2025-10-22 08:43:24 INF] () Created Admin user: admin@eventticketing.com
+[2025-10-22 08:43:24 INF] () Created default user: user@eventticketing.com
+[2025-10-22 08:43:24 INF] () Now listening on: https://localhost:7050
+[2025-10-22 08:43:24 INF] () Now listening on: http://localhost:5228
+[2025-10-22 08:43:24 INF] () Application started. Press Ctrl+C to shut down.
+[2025-10-22 08:43:24 INF] () Hosting environment: Development
+[2025-10-22 08:43:24 INF] () Content root path: C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api
+[2025-10-22 08:43:26 INF] (e6104c70-4bb8-40f3-9103-b8587caf31bc) HTTP GET /swagger/index.html responded 200 in 65.9455 ms
+[2025-10-22 08:43:26 INF] (0ea3e8d1-ebd6-4f29-844c-06dab0a3eb5d) HTTP GET /swagger/v1/swagger.json responded 200 in 15.8359 ms
+[2025-10-22 08:43:50 INF] (eeb59109-eba9-439a-afbb-f43b135a1a53) Initialized event "6ace4f19-aa2f-4941-8780-01e51d61a454" 'Test Ticket' with 5000 tickets
+[2025-10-22 08:43:50 INF] (eeb59109-eba9-439a-afbb-f43b135a1a53) HTTP POST /api/Event/initialize responded 200 in 357.6537 ms
+[2025-10-22 08:47:05 INF] (883b531f-8ee7-4bb1-9ae9-2ca4f81a4d88) Book request: Event="6ace4f19-aa2f-4941-8780-01e51d61a454", User=string
+[2025-10-22 08:47:05 ERR] (883b531f-8ee7-4bb1-9ae9-2ca4f81a4d88) HTTP POST /api/Event/book responded 500 in 383.6980 ms
+System.InvalidOperationException: An error was generated for warning 'Microsoft.EntityFrameworkCore.Database.Transaction.TransactionIgnoredWarning': Transactions are not supported by the in-memory store. See https://go.microsoft.com/fwlink/?LinkId=800142 This exception can be suppressed or logged by passing event ID 'InMemoryEventId.TransactionIgnoredWarning' to the 'ConfigureWarnings' method in 'DbContext.OnConfiguring' or 'AddDbContext'.
+   at Microsoft.EntityFrameworkCore.Diagnostics.EventDefinition.Log[TLoggerCategory](IDiagnosticsLogger`1 logger, Exception exception)
+   at Microsoft.EntityFrameworkCore.InMemory.Internal.InMemoryLoggerExtensions.TransactionIgnoredWarning(IDiagnosticsLogger`1 diagnostics)
+   at Microsoft.EntityFrameworkCore.InMemory.Storage.Internal.InMemoryTransactionManager.BeginTransactionAsync(CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Infrastructure.DatabaseFacade.BeginTransactionAsync(CancellationToken cancellationToken)
+   at EventTicketing.Infrastructure.ApplicationDbContext.BeginTransactionAsync() in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Infrastructure\ApplicationDbContext.cs:line 22
+   at EventTicketing.Core.Services.EventService.BookAsync(BookRequest req) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Core\Services\EventService.cs:line 329
+   at EventTicketing.Api.Controllers.EventController.Book(BookRequest req) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api\Controllers\EventsController.cs:line 45
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at EventTicketing.Api.Middleware.UserInfoLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api\Middleware\UserInfoLoggingMiddleware.cs:line 25
+   at EventTicketing.Api.Middleware.CorrelationIdMiddleware.InvokeAsync(HttpContext context) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api\Middleware\CorrelationIdMiddleware.cs:line 29
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+[2025-10-22 08:47:06 ERR] (883b531f-8ee7-4bb1-9ae9-2ca4f81a4d88) An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: An error was generated for warning 'Microsoft.EntityFrameworkCore.Database.Transaction.TransactionIgnoredWarning': Transactions are not supported by the in-memory store. See https://go.microsoft.com/fwlink/?LinkId=800142 This exception can be suppressed or logged by passing event ID 'InMemoryEventId.TransactionIgnoredWarning' to the 'ConfigureWarnings' method in 'DbContext.OnConfiguring' or 'AddDbContext'.
+   at Microsoft.EntityFrameworkCore.Diagnostics.EventDefinition.Log[TLoggerCategory](IDiagnosticsLogger`1 logger, Exception exception)
+   at Microsoft.EntityFrameworkCore.InMemory.Internal.InMemoryLoggerExtensions.TransactionIgnoredWarning(IDiagnosticsLogger`1 diagnostics)
+   at Microsoft.EntityFrameworkCore.InMemory.Storage.Internal.InMemoryTransactionManager.BeginTransactionAsync(CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Infrastructure.DatabaseFacade.BeginTransactionAsync(CancellationToken cancellationToken)
+   at EventTicketing.Infrastructure.ApplicationDbContext.BeginTransactionAsync() in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Infrastructure\ApplicationDbContext.cs:line 22
+   at EventTicketing.Core.Services.EventService.BookAsync(BookRequest req) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Core\Services\EventService.cs:line 329
+   at EventTicketing.Api.Controllers.EventController.Book(BookRequest req) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api\Controllers\EventsController.cs:line 45
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at EventTicketing.Api.Middleware.UserInfoLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api\Middleware\UserInfoLoggingMiddleware.cs:line 25
+   at EventTicketing.Api.Middleware.CorrelationIdMiddleware.InvokeAsync(HttpContext context) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api\Middleware\CorrelationIdMiddleware.cs:line 29
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+[2025-10-22 08:47:25 INF] (f6261ba9-9a1c-4ffc-a1c1-3e0078c5ae6c) Cancel request: Event="3fa85f64-5717-4562-b3fc-2c963f66afa6", User=string
+[2025-10-22 08:47:25 WRN] (f6261ba9-9a1c-4ffc-a1c1-3e0078c5ae6c) Cancel failed: Event "3fa85f64-5717-4562-b3fc-2c963f66afa6" not found
+[2025-10-22 08:47:25 INF] (f6261ba9-9a1c-4ffc-a1c1-3e0078c5ae6c) HTTP POST /api/Event/cancel responded 200 in 43.2955 ms
+[2025-10-22 08:53:11 INF] () Now listening on: https://localhost:7050
+[2025-10-22 08:53:11 INF] () Now listening on: http://localhost:5228
+[2025-10-22 08:53:11 INF] () Application started. Press Ctrl+C to shut down.
+[2025-10-22 08:53:11 INF] () Hosting environment: Development
+[2025-10-22 08:53:11 INF] () Content root path: C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api
+[2025-10-22 08:53:12 INF] (4fe3e146-3658-44d8-af14-526ca0b55693) HTTP GET /swagger/index.html responded 200 in 132.6037 ms
+[2025-10-22 08:53:12 INF] (88c9e5e5-6550-49ab-987a-60eb6772e4c3) HTTP GET /swagger/v1/swagger.json responded 200 in 15.4905 ms
+[2025-10-22 08:53:42 INF] (c2ba5d28-25ea-4e8f-b9af-75f8c7508431) Initialized event "fc6eba09-7619-4124-85f8-466bf77a5e0d" 'Test' with 50000 tickets
+[2025-10-22 08:53:42 INF] (c2ba5d28-25ea-4e8f-b9af-75f8c7508431) HTTP POST /api/Event/initialize responded 200 in 480.9561 ms
+[2025-10-22 09:14:36 INF] (32b20c14-e5db-4e99-a7de-f9ea38c2ac28) Book request: Event="fc6eba09-7619-4124-85f8-466bf77a5e0d", User=string
+[2025-10-22 09:14:36 WRN] (32b20c14-e5db-4e99-a7de-f9ea38c2ac28) Savepoints are disabled because Multiple Active Result Sets (MARS) is enabled. If 'SaveChanges' fails, then the transaction cannot be automatically rolled back to a known clean state. Instead, the transaction should be rolled back by the application before retrying 'SaveChanges'. See https://go.microsoft.com/fwlink/?linkid=2149338 for more information and examples. To identify the code which triggers this warning, call 'ConfigureWarnings(w => w.Throw(SqlServerEventId.SavepointsDisabledBecauseOfMARS))'.
+[2025-10-22 09:14:36 ERR] (32b20c14-e5db-4e99-a7de-f9ea38c2ac28) An exception occurred in the database while saving changes for context type 'EventTicketing.Infrastructure.ApplicationDbContext'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Cannot insert the value NULL into column 'Status', table 'EventTicketingDb.dbo.Orders'; column does not allow nulls. INSERT fails.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryHasMoreResults(Boolean& moreResults)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryNextResult(Boolean& more)
+   at Microsoft.Data.SqlClient.SqlDataReader.NextResultAsyncExecute(Task task, Object state)
+   at Microsoft.Data.SqlClient.SqlDataReader.InvokeAsyncCall[T](SqlDataReaderBaseAsyncCallContext`1 context)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeAsync(RelationalDataReader reader, CancellationToken cancellationToken)
+ClientConnectionId:228e6022-4a97-4a42-97bd-8e1a3ba1ef45
+Error Number:515,State:2,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeAsync(RelationalDataReader reader, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Cannot insert the value NULL into column 'Status', table 'EventTicketingDb.dbo.Orders'; column does not allow nulls. INSERT fails.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryHasMoreResults(Boolean& moreResults)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryNextResult(Boolean& more)
+   at Microsoft.Data.SqlClient.SqlDataReader.NextResultAsyncExecute(Task task, Object state)
+   at Microsoft.Data.SqlClient.SqlDataReader.InvokeAsyncCall[T](SqlDataReaderBaseAsyncCallContext`1 context)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeAsync(RelationalDataReader reader, CancellationToken cancellationToken)
+ClientConnectionId:228e6022-4a97-4a42-97bd-8e1a3ba1ef45
+Error Number:515,State:2,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeAsync(RelationalDataReader reader, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+[2025-10-22 09:14:36 ERR] (32b20c14-e5db-4e99-a7de-f9ea38c2ac28) Booking transaction failed for Event "fc6eba09-7619-4124-85f8-466bf77a5e0d" User string
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Cannot insert the value NULL into column 'Status', table 'EventTicketingDb.dbo.Orders'; column does not allow nulls. INSERT fails.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryHasMoreResults(Boolean& moreResults)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryNextResult(Boolean& more)
+   at Microsoft.Data.SqlClient.SqlDataReader.NextResultAsyncExecute(Task task, Object state)
+   at Microsoft.Data.SqlClient.SqlDataReader.InvokeAsyncCall[T](SqlDataReaderBaseAsyncCallContext`1 context)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeAsync(RelationalDataReader reader, CancellationToken cancellationToken)
+ClientConnectionId:228e6022-4a97-4a42-97bd-8e1a3ba1ef45
+Error Number:515,State:2,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeAsync(RelationalDataReader reader, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at EventTicketing.Core.Services.EventService.BookAsync(BookRequest req) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Core\Services\EventService.cs:line 345
+[2025-10-22 09:14:36 ERR] (32b20c14-e5db-4e99-a7de-f9ea38c2ac28) HTTP POST /api/Event/book responded 500 in 576.7157 ms
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Cannot insert the value NULL into column 'Status', table 'EventTicketingDb.dbo.Orders'; column does not allow nulls. INSERT fails.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryHasMoreResults(Boolean& moreResults)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryNextResult(Boolean& more)
+   at Microsoft.Data.SqlClient.SqlDataReader.NextResultAsyncExecute(Task task, Object state)
+   at Microsoft.Data.SqlClient.SqlDataReader.InvokeAsyncCall[T](SqlDataReaderBaseAsyncCallContext`1 context)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeAsync(RelationalDataReader reader, CancellationToken cancellationToken)
+ClientConnectionId:228e6022-4a97-4a42-97bd-8e1a3ba1ef45
+Error Number:515,State:2,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeAsync(RelationalDataReader reader, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at EventTicketing.Core.Services.EventService.BookAsync(BookRequest req) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Core\Services\EventService.cs:line 345
+   at EventTicketing.Core.Services.EventService.BookAsync(BookRequest req) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Core\Services\EventService.cs:line 357
+   at EventTicketing.Api.Controllers.EventController.Book(BookRequest req) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api\Controllers\EventsController.cs:line 45
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at EventTicketing.Api.Middleware.UserInfoLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api\Middleware\UserInfoLoggingMiddleware.cs:line 25
+   at EventTicketing.Api.Middleware.CorrelationIdMiddleware.InvokeAsync(HttpContext context) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api\Middleware\CorrelationIdMiddleware.cs:line 29
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+[2025-10-22 09:14:36 ERR] (32b20c14-e5db-4e99-a7de-f9ea38c2ac28) An unhandled exception has occurred while executing the request.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Cannot insert the value NULL into column 'Status', table 'EventTicketingDb.dbo.Orders'; column does not allow nulls. INSERT fails.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryHasMoreResults(Boolean& moreResults)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryNextResult(Boolean& more)
+   at Microsoft.Data.SqlClient.SqlDataReader.NextResultAsyncExecute(Task task, Object state)
+   at Microsoft.Data.SqlClient.SqlDataReader.InvokeAsyncCall[T](SqlDataReaderBaseAsyncCallContext`1 context)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeAsync(RelationalDataReader reader, CancellationToken cancellationToken)
+ClientConnectionId:228e6022-4a97-4a42-97bd-8e1a3ba1ef45
+Error Number:515,State:2,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeAsync(RelationalDataReader reader, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at EventTicketing.Core.Services.EventService.BookAsync(BookRequest req) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Core\Services\EventService.cs:line 345
+   at EventTicketing.Core.Services.EventService.BookAsync(BookRequest req) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Core\Services\EventService.cs:line 357
+   at EventTicketing.Api.Controllers.EventController.Book(BookRequest req) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api\Controllers\EventsController.cs:line 45
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at EventTicketing.Api.Middleware.UserInfoLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api\Middleware\UserInfoLoggingMiddleware.cs:line 25
+   at EventTicketing.Api.Middleware.CorrelationIdMiddleware.InvokeAsync(HttpContext context) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api\Middleware\CorrelationIdMiddleware.cs:line 29
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+[2025-10-22 09:18:56 INF] () Now listening on: https://localhost:7050
+[2025-10-22 09:18:56 INF] () Now listening on: http://localhost:5228
+[2025-10-22 09:18:56 INF] () Application started. Press Ctrl+C to shut down.
+[2025-10-22 09:18:56 INF] () Hosting environment: Development
+[2025-10-22 09:18:56 INF] () Content root path: C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api
+[2025-10-22 09:18:57 INF] (bd568730-8383-43ae-a375-efda185a3cee) HTTP GET /swagger/index.html responded 200 in 68.3907 ms
+[2025-10-22 09:18:57 INF] (59969e3c-d37b-43cc-ad55-b6d69b2d19e9) HTTP GET /swagger/v1/swagger.json responded 200 in 14.9862 ms
+[2025-10-22 09:19:21 INF] (6750bed5-7462-416f-9bbc-a64eab78bddc) HTTP GET / responded 302 in 68.0828 ms
+[2025-10-22 09:19:21 INF] (02105ff7-b704-4f9c-bb1d-688aa0834584) HTTP GET /swagger/index.html responded 200 in 6.2212 ms
+[2025-10-22 09:24:57 INF] (5f61d2e2-cf7c-4d4b-bf37-bda0b41cd08b) Book request: Event="fc6eba09-7619-4124-85f8-466bf77a5e0d", User=string
+[2025-10-22 09:27:06 WRN] (5f61d2e2-cf7c-4d4b-bf37-bda0b41cd08b) Savepoints are disabled because Multiple Active Result Sets (MARS) is enabled. If 'SaveChanges' fails, then the transaction cannot be automatically rolled back to a known clean state. Instead, the transaction should be rolled back by the application before retrying 'SaveChanges'. See https://go.microsoft.com/fwlink/?linkid=2149338 for more information and examples. To identify the code which triggers this warning, call 'ConfigureWarnings(w => w.Throw(SqlServerEventId.SavepointsDisabledBecauseOfMARS))'.
+[2025-10-22 09:27:15 INF] (5f61d2e2-cf7c-4d4b-bf37-bda0b41cd08b) Ticket booked: Order "dcc1b0ab-d574-4a4e-b1c1-2c1d554c31bd" for Event "fc6eba09-7619-4124-85f8-466bf77a5e0d" User string
+[2025-10-22 09:27:31 INF] (5f61d2e2-cf7c-4d4b-bf37-bda0b41cd08b) HTTP POST /api/Event/book responded 200 in 156775.1262 ms
+[2025-10-22 09:37:53 INF] (17af938a-2100-43f0-9b13-6368cd1e2909) Cancel request: Event="fc6eba09-7619-4124-85f8-466bf77a5e0d", User=string
+[2025-10-22 09:37:53 WRN] (17af938a-2100-43f0-9b13-6368cd1e2909) Savepoints are disabled because Multiple Active Result Sets (MARS) is enabled. If 'SaveChanges' fails, then the transaction cannot be automatically rolled back to a known clean state. Instead, the transaction should be rolled back by the application before retrying 'SaveChanges'. See https://go.microsoft.com/fwlink/?linkid=2149338 for more information and examples. To identify the code which triggers this warning, call 'ConfigureWarnings(w => w.Throw(SqlServerEventId.SavepointsDisabledBecauseOfMARS))'.
+[2025-10-22 09:37:53 INF] (17af938a-2100-43f0-9b13-6368cd1e2909) Booking cancelled for User string on Event "fc6eba09-7619-4124-85f8-466bf77a5e0d"
+[2025-10-22 09:37:53 INF] (17af938a-2100-43f0-9b13-6368cd1e2909) HTTP POST /api/Event/cancel responded 200 in 180.0616 ms
+[2025-10-22 09:38:12 INF] (80e2c5da-cb0c-4265-8093-6e587a81f0b4) HTTP GET /api/Event/status/FC6EBA09-7619-4124-85F8-466BF77A5E0D responded 200 in 52.2941 ms
+[2025-10-22 09:38:20 INF] (a31199fd-9050-4ecf-86f5-95a929b34639) Rebuilding runtime state from database...
+[2025-10-22 09:38:21 INF] (a31199fd-9050-4ecf-86f5-95a929b34639) Event "fc6eba09-7619-4124-85f8-466bf77a5e0d": runtime sold=0, waiting-list=0
+[2025-10-22 09:38:21 INF] (a31199fd-9050-4ecf-86f5-95a929b34639) Runtime state rebuilt successfully.
+[2025-10-22 09:38:21 INF] (a31199fd-9050-4ecf-86f5-95a929b34639) HTTP POST /api/Event/rebuild-runtime responded 200 in 84.6352 ms
+[2025-10-22 09:38:32 INF] (0fa5fe12-8150-4ae4-a0cd-0c9345dac75e) HTTP GET /api/Event/FC6EBA09-7619-4124-85F8-466BF77A5E0D/available responded 200 in 41.3939 ms
+[2025-10-22 09:38:41 INF] (3a62b642-d626-4718-99f0-f5b3c07b8bc2) HTTP GET /api/Event/FC6EBA09-7619-4124-85F8-466BF77A5E0D/waiting-list responded 302 in 23.1521 ms
+[2025-10-22 09:38:41 INF] (6b4b8783-6652-4aae-a58c-d9256ac24777) HTTP GET /Account/Login responded 404 in 0.8107 ms
+[2025-10-22 09:39:09 INF] (852b857c-18de-4141-9e2c-41f6ae91322a) HTTP GET /swagger/index.html responded 200 in 9.7192 ms
+[2025-10-22 09:39:09 ERR] (51b62978-b8e1-4f35-9431-86ebeb47f2e4) HTTP GET /swagger/v1/swagger.json responded 500 in 45.4706 ms
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Ambiguous HTTP method for action - EventTicketing.Api.Controllers.EventController.GetWaitingList (EventTicketing.Api). Actions require an explicit HttpMethod binding for Swagger/OpenAPI 3.0
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperations(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePaths(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerDocumentWithoutFilters(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at EventTicketing.Api.Middleware.UserInfoLoggingMiddleware.InvokeAsync(HttpContext context)
+   at EventTicketing.Api.Middleware.CorrelationIdMiddleware.InvokeAsync(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+[2025-10-22 09:39:09 ERR] (51b62978-b8e1-4f35-9431-86ebeb47f2e4) An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Ambiguous HTTP method for action - EventTicketing.Api.Controllers.EventController.GetWaitingList (EventTicketing.Api). Actions require an explicit HttpMethod binding for Swagger/OpenAPI 3.0
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperations(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePaths(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerDocumentWithoutFilters(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at EventTicketing.Api.Middleware.UserInfoLoggingMiddleware.InvokeAsync(HttpContext context)
+   at EventTicketing.Api.Middleware.CorrelationIdMiddleware.InvokeAsync(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+[2025-10-22 09:39:36 INF] (01234c78-f8f2-46c3-9cb7-a7c2a8799b33) HTTP GET /swagger/index.html responded 200 in 2.4052 ms
+[2025-10-22 09:39:36 INF] (2224fd58-1d72-4e13-a64e-604e0b18128d) HTTP GET /swagger/v1/swagger.json responded 200 in 10.6766 ms
+[2025-10-22 10:24:55 INF] () Now listening on: https://localhost:7050
+[2025-10-22 10:24:55 INF] () Now listening on: http://localhost:5228
+[2025-10-22 10:24:55 INF] () Application started. Press Ctrl+C to shut down.
+[2025-10-22 10:24:55 INF] () Hosting environment: Development
+[2025-10-22 10:24:55 INF] () Content root path: C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api
+[2025-10-22 10:24:56 INF] (1fb1eafd-5a23-4ad5-a31b-99af082c4267) HTTP GET /swagger/index.html responded 200 in 70.1938 ms
+[2025-10-22 10:24:56 INF] (355d85ab-44c0-4419-9b93-e535149407fc) HTTP GET /swagger/v1/swagger.json responded 200 in 14.3726 ms
+[2025-10-22 10:32:22 INF] () Now listening on: https://localhost:7050
+[2025-10-22 10:32:22 INF] () Now listening on: http://localhost:5228
+[2025-10-22 10:32:23 INF] () Application started. Press Ctrl+C to shut down.
+[2025-10-22 10:32:23 INF] () Hosting environment: Development
+[2025-10-22 10:32:23 INF] () Content root path: C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api
+[2025-10-22 10:32:24 INF] (ef539c2f-a6e0-4a54-b877-d6cfb7c173c0) HTTP GET /swagger/index.html responded 200 in 71.5683 ms
+[2025-10-22 10:32:24 INF] (4c8591fb-85a2-465b-a474-f1a5718cdca8) HTTP GET /swagger/v1/swagger.json responded 200 in 16.5027 ms

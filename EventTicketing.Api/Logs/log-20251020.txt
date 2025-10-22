@@ -1,0 +1,279 @@
+[2025-10-20 22:32:10 INF] () Created role: Admin
+[2025-10-20 22:32:10 INF] () Created role: User
+[2025-10-20 22:32:10 INF] () Created Admin user: admin@eventticketing.com
+[2025-10-20 22:32:10 INF] () Created default user: user@eventticketing.com
+[2025-10-20 22:32:10 INF] () Starting EventTicketing API...
+[2025-10-20 22:32:11 INF] () Now listening on: https://localhost:7050
+[2025-10-20 22:32:11 INF] () Now listening on: http://localhost:5228
+[2025-10-20 22:32:11 INF] () Application started. Press Ctrl+C to shut down.
+[2025-10-20 22:32:11 INF] () Hosting environment: Development
+[2025-10-20 22:32:11 INF] () Content root path: C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api
+[2025-10-20 22:32:14 INF] (0594bcf8-6853-44db-ba92-c08eb478487e) HTTP GET /swagger/index.html responded 200 in 289.2589 ms
+[2025-10-20 22:32:14 INF] (5973358a-4e0a-4394-8430-57f0b65f2973) HTTP GET /swagger/v1/swagger.json responded 200 in 38.7998 ms
+[2025-10-20 23:14:03 INF] () Created role: Admin
+[2025-10-20 23:14:03 INF] () Created role: User
+[2025-10-20 23:14:04 INF] () Created Admin user: admin@eventticketing.com
+[2025-10-20 23:14:04 INF] () Created default user: user@eventticketing.com
+[2025-10-20 23:14:04 INF] () Starting EventTicketing API...
+[2025-10-20 23:14:04 INF] () Now listening on: https://localhost:7050
+[2025-10-20 23:14:04 INF] () Now listening on: http://localhost:5228
+[2025-10-20 23:14:04 INF] () Application started. Press Ctrl+C to shut down.
+[2025-10-20 23:14:04 INF] () Hosting environment: Development
+[2025-10-20 23:14:04 INF] () Content root path: C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api
+[2025-10-20 23:14:06 INF] (8bb482f6-8a74-488d-b3c6-39685b3fa5f6) HTTP GET /swagger/index.html responded 200 in 142.8131 ms
+[2025-10-20 23:14:07 INF] (84ead718-e423-46a1-9cf2-14f2c0174c82) HTTP GET /swagger/v1/swagger.json responded 200 in 21.9322 ms
+[2025-10-20 23:17:02 INF] () Created role: Admin
+[2025-10-20 23:17:02 INF] () Created role: User
+[2025-10-20 23:17:02 INF] () Created Admin user: admin@eventticketing.com
+[2025-10-20 23:17:02 INF] () Created default user: user@eventticketing.com
+[2025-10-20 23:17:02 INF] () Starting EventTicketing API...
+[2025-10-20 23:17:02 INF] () Now listening on: https://localhost:7050
+[2025-10-20 23:17:02 INF] () Now listening on: http://localhost:5228
+[2025-10-20 23:17:03 INF] () Application started. Press Ctrl+C to shut down.
+[2025-10-20 23:17:03 INF] () Hosting environment: Development
+[2025-10-20 23:17:03 INF] () Content root path: C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api
+[2025-10-20 23:17:04 INF] (0771eccd-bdb2-4aab-b6c2-b49f923070e3) HTTP GET /swagger/index.html responded 200 in 97.7354 ms
+[2025-10-20 23:17:05 INF] (86e3622e-ff58-4bf1-93e6-d81e8c975005) HTTP GET /swagger/v1/swagger.json responded 200 in 21.6394 ms
+[2025-10-20 23:22:31 INF] (cc18af23-895e-48af-ad48-449facc2e185) Attempting to register user Okoro Nnamdi
+[2025-10-20 23:22:33 WRN] (cc18af23-895e-48af-ad48-449facc2e185) User registration failed for Okoro Nnamdi: Username 'Okoro Nnamdi' is invalid, can only contain letters or digits.
+[2025-10-20 23:22:37 ERR] (cc18af23-895e-48af-ad48-449facc2e185) HTTP POST /api/Auth/register responded 500 in 8302.4316 ms
+System.ApplicationException: Username 'Okoro Nnamdi' is invalid, can only contain letters or digits.
+   at EventTicketing.Core.Services.AuthService.RegisterAsync(RegisterRequest request) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Core\Services\AuthService.cs:line 121
+   at EventTicketing.Api.Controllers.AuthController.Register(RegisterRequest request) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api\Controllers\AuthController.cs:line 22
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at EventTicketing.API.Middleware.UserInfoLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api\Middleware\UserInfoLoggingMiddleware.cs:line 25
+   at EventTicketing.API.Middleware.CorrelationIdMiddleware.InvokeAsync(HttpContext context) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api\Middleware\CorrelationIdMiddleware.cs:line 29
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+[2025-10-20 23:22:37 ERR] (cc18af23-895e-48af-ad48-449facc2e185) An unhandled exception has occurred while executing the request.
+System.ApplicationException: Username 'Okoro Nnamdi' is invalid, can only contain letters or digits.
+   at EventTicketing.Core.Services.AuthService.RegisterAsync(RegisterRequest request) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Core\Services\AuthService.cs:line 121
+   at EventTicketing.Api.Controllers.AuthController.Register(RegisterRequest request) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api\Controllers\AuthController.cs:line 22
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at EventTicketing.API.Middleware.UserInfoLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api\Middleware\UserInfoLoggingMiddleware.cs:line 25
+   at EventTicketing.API.Middleware.CorrelationIdMiddleware.InvokeAsync(HttpContext context) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api\Middleware\CorrelationIdMiddleware.cs:line 29
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+[2025-10-20 23:23:13 INF] (7a07e66a-e10f-43e7-8bd0-dd7bfade98f6) Attempting to register user OkoroNnamdi
+[2025-10-20 23:23:22 INF] (7a07e66a-e10f-43e7-8bd0-dd7bfade98f6) User OkoroNnamdi registered successfully with role Admin
+[2025-10-20 23:23:38 ERR] (7a07e66a-e10f-43e7-8bd0-dd7bfade98f6) HTTP POST /api/Auth/register responded 500 in 27990.8875 ms
+System.ArgumentOutOfRangeException: IDX10720: Unable to create KeyedHashAlgorithm for algorithm 'HS256', the key size must be greater than: '256' bits, key has '176' bits. (Parameter 'keyBytes')
+   at Microsoft.IdentityModel.Tokens.CryptoProviderFactory.ValidateKeySize(Byte[] keyBytes, String algorithm, Int32 expectedNumberOfBytes)
+   at Microsoft.IdentityModel.Tokens.CryptoProviderFactory.CreateKeyedHashAlgorithm(Byte[] keyBytes, String algorithm)
+   at Microsoft.IdentityModel.Tokens.SymmetricSignatureProvider.CreateKeyedHashAlgorithm()
+   at Microsoft.IdentityModel.Tokens.DisposableObjectPool`1.CreateInstance()
+   at Microsoft.IdentityModel.Tokens.DisposableObjectPool`1.Allocate()
+   at Microsoft.IdentityModel.Tokens.SymmetricSignatureProvider.GetKeyedHashAlgorithm(Byte[] keyBytes, String algorithm)
+   at Microsoft.IdentityModel.Tokens.SymmetricSignatureProvider.Sign(Byte[] input)
+   at Microsoft.IdentityModel.JsonWebTokens.JwtTokenUtilities.CreateEncodedSignature(String input, SigningCredentials signingCredentials)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.WriteToken(SecurityToken token)
+   at EventTicketing.Core.Services.AuthService.GenerateTokenAsync(IdentityUser user) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Core\Services\AuthService.cs:line 175
+   at EventTicketing.Core.Services.AuthService.RegisterAsync(RegisterRequest request) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Core\Services\AuthService.cs:line 134
+   at EventTicketing.Api.Controllers.AuthController.Register(RegisterRequest request) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api\Controllers\AuthController.cs:line 22
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at EventTicketing.API.Middleware.UserInfoLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api\Middleware\UserInfoLoggingMiddleware.cs:line 25
+   at EventTicketing.API.Middleware.CorrelationIdMiddleware.InvokeAsync(HttpContext context) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api\Middleware\CorrelationIdMiddleware.cs:line 29
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+[2025-10-20 23:23:38 ERR] (7a07e66a-e10f-43e7-8bd0-dd7bfade98f6) An unhandled exception has occurred while executing the request.
+System.ArgumentOutOfRangeException: IDX10720: Unable to create KeyedHashAlgorithm for algorithm 'HS256', the key size must be greater than: '256' bits, key has '176' bits. (Parameter 'keyBytes')
+   at Microsoft.IdentityModel.Tokens.CryptoProviderFactory.ValidateKeySize(Byte[] keyBytes, String algorithm, Int32 expectedNumberOfBytes)
+   at Microsoft.IdentityModel.Tokens.CryptoProviderFactory.CreateKeyedHashAlgorithm(Byte[] keyBytes, String algorithm)
+   at Microsoft.IdentityModel.Tokens.SymmetricSignatureProvider.CreateKeyedHashAlgorithm()
+   at Microsoft.IdentityModel.Tokens.DisposableObjectPool`1.CreateInstance()
+   at Microsoft.IdentityModel.Tokens.DisposableObjectPool`1.Allocate()
+   at Microsoft.IdentityModel.Tokens.SymmetricSignatureProvider.GetKeyedHashAlgorithm(Byte[] keyBytes, String algorithm)
+   at Microsoft.IdentityModel.Tokens.SymmetricSignatureProvider.Sign(Byte[] input)
+   at Microsoft.IdentityModel.JsonWebTokens.JwtTokenUtilities.CreateEncodedSignature(String input, SigningCredentials signingCredentials)
+   at System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.WriteToken(SecurityToken token)
+   at EventTicketing.Core.Services.AuthService.GenerateTokenAsync(IdentityUser user) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Core\Services\AuthService.cs:line 175
+   at EventTicketing.Core.Services.AuthService.RegisterAsync(RegisterRequest request) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Core\Services\AuthService.cs:line 134
+   at EventTicketing.Api.Controllers.AuthController.Register(RegisterRequest request) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api\Controllers\AuthController.cs:line 22
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at EventTicketing.API.Middleware.UserInfoLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api\Middleware\UserInfoLoggingMiddleware.cs:line 25
+   at EventTicketing.API.Middleware.CorrelationIdMiddleware.InvokeAsync(HttpContext context) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api\Middleware\CorrelationIdMiddleware.cs:line 29
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+[2025-10-20 23:26:33 INF] () Created role: Admin
+[2025-10-20 23:26:33 INF] () Created role: User
+[2025-10-20 23:26:33 INF] () Created Admin user: admin@eventticketing.com
+[2025-10-20 23:26:33 INF] () Created default user: user@eventticketing.com
+[2025-10-20 23:26:33 INF] () Starting EventTicketing API...
+[2025-10-20 23:26:33 INF] () Now listening on: https://localhost:7050
+[2025-10-20 23:26:33 INF] () Now listening on: http://localhost:5228
+[2025-10-20 23:26:33 INF] () Application started. Press Ctrl+C to shut down.
+[2025-10-20 23:26:33 INF] () Hosting environment: Development
+[2025-10-20 23:26:33 INF] () Content root path: C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api
+[2025-10-20 23:26:35 INF] (ff75e23f-9c91-47c0-a06a-cd659243250f) HTTP GET /swagger/index.html responded 200 in 101.7665 ms
+[2025-10-20 23:26:35 INF] (66e79588-6bb4-4af6-b6fe-9ff5fa4435cb) HTTP GET /swagger/v1/swagger.json responded 200 in 21.6836 ms
+[2025-10-20 23:27:16 INF] (3ebbfafe-502e-4f29-8c12-d05b2a3837c5) Attempting to register user Nnamdi
+[2025-10-20 23:27:18 INF] (3ebbfafe-502e-4f29-8c12-d05b2a3837c5) User Nnamdi registered successfully with role admin
+[2025-10-20 23:27:33 INF] (3ebbfafe-502e-4f29-8c12-d05b2a3837c5) HTTP POST /api/Auth/register responded 200 in 20865.3663 ms
+[2025-10-20 23:28:25 INF] (5f6fbcb4-f9c2-42c9-b830-00d1f2f9ed11) Attempting login for Nnamdi
+[2025-10-20 23:28:26 INF] (5f6fbcb4-f9c2-42c9-b830-00d1f2f9ed11) Login successful for Nnamdi
+[2025-10-20 23:28:26 INF] (5f6fbcb4-f9c2-42c9-b830-00d1f2f9ed11) HTTP POST /api/Auth/login responded 200 in 371.3860 ms
+[2025-10-20 23:29:18 INF] (255f031b-7733-4c6c-8aab-6ce3f48cdd2a) HTTP POST /api/Event/initialize responded 302 in 68.7208 ms
+[2025-10-20 23:29:18 INF] (45e1e0f9-3ec5-4de9-8ba5-738a024b44eb) HTTP GET /Account/Login responded 404 in 0.9413 ms
+[2025-10-20 23:29:34 INF] (bdef4354-8ba2-4b82-baaa-9a393e8d256c) HTTP POST /api/Event/book responded 302 in 4.8248 ms
+[2025-10-20 23:29:34 INF] (c1493833-ec6f-43a5-b397-8f2028367504) HTTP GET /Account/Login responded 404 in 0.4457 ms
+[2025-10-20 23:29:41 INF] (c716dc11-4a36-4b25-a7c9-5a60482fc816) HTTP POST /api/Event/cancel responded 302 in 5.1265 ms
+[2025-10-20 23:29:41 INF] (e062f990-3603-432a-b7f2-87e497283a39) HTTP GET /Account/Login responded 404 in 0.3429 ms
+[2025-10-20 23:35:06 INF] () Created role: Admin
+[2025-10-20 23:35:06 INF] () Created role: User
+[2025-10-20 23:35:06 INF] () Created Admin user: admin@eventticketing.com
+[2025-10-20 23:35:06 INF] () Created default user: user@eventticketing.com
+[2025-10-20 23:35:07 INF] () Starting EventTicketing API...
+[2025-10-20 23:35:07 INF] () Now listening on: https://localhost:7050
+[2025-10-20 23:35:07 INF] () Now listening on: http://localhost:5228
+[2025-10-20 23:35:07 INF] () Application started. Press Ctrl+C to shut down.
+[2025-10-20 23:35:07 INF] () Hosting environment: Development
+[2025-10-20 23:35:07 INF] () Content root path: C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api
+[2025-10-20 23:35:08 INF] (e3b74871-8486-4c00-b1f5-0b6c76be7e2a) HTTP GET /swagger/index.html responded 200 in 92.7182 ms
+[2025-10-20 23:35:09 INF] (3f213e53-e436-4653-afd8-42f9198d97f5) HTTP GET /swagger/v1/swagger.json responded 200 in 17.7768 ms
+[2025-10-20 23:35:35 INF] (6cae64b2-38dd-4000-8edb-20a5f5c247d0) Attempting login for Nnamdi
+[2025-10-20 23:35:35 WRN] (6cae64b2-38dd-4000-8edb-20a5f5c247d0) Invalid login attempt for Nnamdi
+[2025-10-20 23:35:36 ERR] (6cae64b2-38dd-4000-8edb-20a5f5c247d0) HTTP POST /api/Auth/login responded 500 in 646.5444 ms
+System.UnauthorizedAccessException: Invalid username or password.
+   at EventTicketing.Core.Services.AuthService.LoginAsync(LoginRequest request) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Core\Services\AuthService.cs:line 145
+   at EventTicketing.Api.Controllers.AuthController.Login(LoginRequest request) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api\Controllers\AuthController.cs:line 29
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at EventTicketing.API.Middleware.UserInfoLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api\Middleware\UserInfoLoggingMiddleware.cs:line 25
+   at EventTicketing.API.Middleware.CorrelationIdMiddleware.InvokeAsync(HttpContext context) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api\Middleware\CorrelationIdMiddleware.cs:line 29
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+[2025-10-20 23:35:36 ERR] (6cae64b2-38dd-4000-8edb-20a5f5c247d0) An unhandled exception has occurred while executing the request.
+System.UnauthorizedAccessException: Invalid username or password.
+   at EventTicketing.Core.Services.AuthService.LoginAsync(LoginRequest request) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Core\Services\AuthService.cs:line 145
+   at EventTicketing.Api.Controllers.AuthController.Login(LoginRequest request) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api\Controllers\AuthController.cs:line 29
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at EventTicketing.API.Middleware.UserInfoLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api\Middleware\UserInfoLoggingMiddleware.cs:line 25
+   at EventTicketing.API.Middleware.CorrelationIdMiddleware.InvokeAsync(HttpContext context) in C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api\Middleware\CorrelationIdMiddleware.cs:line 29
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+[2025-10-20 23:37:07 INF] () Created role: Admin
+[2025-10-20 23:37:07 INF] () Created role: User
+[2025-10-20 23:37:07 INF] () Created Admin user: admin@eventticketing.com
+[2025-10-20 23:37:07 INF] () Created default user: user@eventticketing.com
+[2025-10-20 23:37:07 INF] () Starting EventTicketing API...
+[2025-10-20 23:37:07 INF] () Now listening on: https://localhost:7050
+[2025-10-20 23:37:07 INF] () Now listening on: http://localhost:5228
+[2025-10-20 23:37:07 INF] () Application started. Press Ctrl+C to shut down.
+[2025-10-20 23:37:07 INF] () Hosting environment: Development
+[2025-10-20 23:37:07 INF] () Content root path: C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api
+[2025-10-20 23:37:09 INF] (23dc456d-145e-4b8c-a4a5-ceaac8ef7291) HTTP GET /swagger/index.html responded 200 in 121.6034 ms
+[2025-10-20 23:37:09 INF] (24d3084c-be9b-4078-9dcf-35f833a60930) HTTP GET /swagger/v1/swagger.json responded 200 in 23.1989 ms
+[2025-10-20 23:38:02 INF] (58543069-3298-4f3d-a20c-002b187d4131) Attempting to register user okoronnamdi4044@gmail.com
+[2025-10-20 23:38:02 INF] (58543069-3298-4f3d-a20c-002b187d4131) User okoronnamdi4044@gmail.com registered successfully with role Admin
+[2025-10-20 23:38:02 INF] (58543069-3298-4f3d-a20c-002b187d4131) HTTP POST /api/Auth/register responded 200 in 5381.0355 ms
+[2025-10-20 23:38:35 INF] (40187a53-7655-4da0-9a4a-9a62df64eddd) Attempting login for okoronnamdi4044@gmail.com
+[2025-10-20 23:38:36 INF] (40187a53-7655-4da0-9a4a-9a62df64eddd) Login successful for okoronnamdi4044@gmail.com
+[2025-10-20 23:38:36 INF] (40187a53-7655-4da0-9a4a-9a62df64eddd) HTTP POST /api/Auth/login responded 200 in 359.7554 ms
+[2025-10-20 23:39:05 INF] (7a1f8874-ca4e-4e72-97fe-c938a9a6279c) HTTP POST /api/Event/initialize responded 302 in 54.4858 ms
+[2025-10-20 23:39:05 INF] (6db0074b-37b9-418e-859b-31bc502f9240) HTTP GET /Account/Login responded 404 in 1.1063 ms
+[2025-10-20 23:48:49 INF] () Created role: Admin
+[2025-10-20 23:48:49 INF] () Created role: User
+[2025-10-20 23:48:49 INF] () Created Admin user: admin@eventticketing.com
+[2025-10-20 23:48:49 INF] () Created default user: user@eventticketing.com
+[2025-10-20 23:48:49 INF] () Starting EventTicketing API...
+[2025-10-20 23:48:50 INF] () Now listening on: https://localhost:7050
+[2025-10-20 23:48:50 INF] () Now listening on: http://localhost:5228
+[2025-10-20 23:48:50 INF] () Application started. Press Ctrl+C to shut down.
+[2025-10-20 23:48:50 INF] () Hosting environment: Development
+[2025-10-20 23:48:50 INF] () Content root path: C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api
+[2025-10-20 23:48:52 INF] (36a43eae-d484-4b5d-a9cc-792d35fb921a) HTTP GET /swagger/index.html responded 200 in 133.5190 ms
+[2025-10-20 23:48:52 INF] (e24353c0-f9f8-4020-8dbf-712caf3a49a3) HTTP GET /swagger/v1/swagger.json responded 200 in 24.0454 ms
+[2025-10-20 23:48:58 INF] (c42a8bc1-b657-4384-834f-4db0c8d30673) HTTP POST /api/Event/initialize responded 302 in 78.3036 ms
+[2025-10-20 23:48:58 INF] (6390a117-6aa0-4241-a27a-6cc8b314566f) HTTP GET /Account/Login responded 404 in 10.3477 ms
+[2025-10-20 23:52:02 INF] () Created role: Admin
+[2025-10-20 23:52:02 INF] () Created role: User
+[2025-10-20 23:52:02 INF] () Created Admin user: admin@eventticketing.com
+[2025-10-20 23:52:03 INF] () Created default user: user@eventticketing.com
+[2025-10-20 23:52:03 INF] () Starting EventTicketing API...
+[2025-10-20 23:52:04 INF] () Now listening on: https://localhost:7050
+[2025-10-20 23:52:04 INF] () Now listening on: http://localhost:5228
+[2025-10-20 23:52:04 INF] () Application started. Press Ctrl+C to shut down.
+[2025-10-20 23:52:04 INF] () Hosting environment: Development
+[2025-10-20 23:52:04 INF] () Content root path: C:\Users\SDSDSTAFF\source\repos\EventTicketing\EventTicketing.Api
+[2025-10-20 23:52:07 INF] (b7b10a65-bf98-460c-964e-5f721a55ca78) HTTP GET /swagger/index.html responded 200 in 250.7689 ms
+[2025-10-20 23:52:07 INF] (c21af69d-f1cb-46df-9145-4f93a8876426) HTTP GET /swagger/v1/swagger.json responded 200 in 36.3326 ms
+[2025-10-20 23:52:12 INF] (0d695e6b-08a9-4a3b-9011-a1d068fd120b) HTTP POST /api/Event/initialize responded 302 in 85.0871 ms
+[2025-10-20 23:52:12 INF] (bc3bbbba-23cb-4e59-9469-6ab265e7ab39) HTTP GET /Account/Login responded 404 in 6.6754 ms
+[2025-10-20 23:52:23 INF] (8781ea22-85b3-46be-9ded-3a1fc15e0b07) HTTP POST /api/Event/book responded 302 in 7.0003 ms
+[2025-10-20 23:52:23 INF] (ea12268c-04ac-4478-af87-f13b2b69ada9) HTTP GET /Account/Login responded 404 in 0.4356 ms
+[2025-10-20 23:52:36 INF] (edb2ba10-0c81-4e6a-932b-02bdde98f1b3) HTTP POST /api/Event/rebuild-runtime responded 302 in 4.7971 ms
+[2025-10-20 23:52:36 INF] (60c8da41-1f89-42c6-84ca-8997536fa2ff) HTTP GET /Account/Login responded 404 in 0.7587 ms

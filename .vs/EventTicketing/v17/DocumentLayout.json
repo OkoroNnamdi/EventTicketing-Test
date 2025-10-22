@@ -1,0 +1,667 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D7B72630-1B11-4BDF-A533-67965D231979}|EventTicketing.Api\\EventTicketing.Api.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.api\\controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7B72630-1B11-4BDF-A533-67965D231979}|EventTicketing.Api\\EventTicketing.Api.csproj|solutionrelative:eventticketing.api\\controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94F2693D-D89F-4292-8048-1249FEE9CB5A}|EventTicketing.Tests\\EventTicketing.Tests.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.tests\\eventservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94F2693D-D89F-4292-8048-1249FEE9CB5A}|EventTicketing.Tests\\EventTicketing.Tests.csproj|solutionrelative:eventticketing.tests\\eventservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94F2693D-D89F-4292-8048-1249FEE9CB5A}|EventTicketing.Tests\\EventTicketing.Tests.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.tests\\authservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94F2693D-D89F-4292-8048-1249FEE9CB5A}|EventTicketing.Tests\\EventTicketing.Tests.csproj|solutionrelative:eventticketing.tests\\authservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94F2693D-D89F-4292-8048-1249FEE9CB5A}|EventTicketing.Tests\\EventTicketing.Tests.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.tests\\helper\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94F2693D-D89F-4292-8048-1249FEE9CB5A}|EventTicketing.Tests\\EventTicketing.Tests.csproj|solutionrelative:eventticketing.tests\\helper\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23613D7-0BBC-4CEC-BBC8-E5419C4514BA}|EventTicketing.Core\\EventTicketing.Core.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.core\\services\\eventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D23613D7-0BBC-4CEC-BBC8-E5419C4514BA}|EventTicketing.Core\\EventTicketing.Core.csproj|solutionrelative:eventticketing.core\\services\\eventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7B72630-1B11-4BDF-A533-67965D231979}|EventTicketing.Api\\EventTicketing.Api.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.api\\middleware\\correlationidmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7B72630-1B11-4BDF-A533-67965D231979}|EventTicketing.Api\\EventTicketing.Api.csproj|solutionrelative:eventticketing.api\\middleware\\correlationidmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7B72630-1B11-4BDF-A533-67965D231979}|EventTicketing.Api\\EventTicketing.Api.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.api\\middleware\\userinfologgingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7B72630-1B11-4BDF-A533-67965D231979}|EventTicketing.Api\\EventTicketing.Api.csproj|solutionrelative:eventticketing.api\\middleware\\userinfologgingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23613D7-0BBC-4CEC-BBC8-E5419C4514BA}|EventTicketing.Core\\EventTicketing.Core.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.core\\models\\dtos\\initializeeventrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D23613D7-0BBC-4CEC-BBC8-E5419C4514BA}|EventTicketing.Core\\EventTicketing.Core.csproj|solutionrelative:eventticketing.core\\models\\dtos\\initializeeventrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23613D7-0BBC-4CEC-BBC8-E5419C4514BA}|EventTicketing.Core\\EventTicketing.Core.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.core\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D23613D7-0BBC-4CEC-BBC8-E5419C4514BA}|EventTicketing.Core\\EventTicketing.Core.csproj|solutionrelative:eventticketing.core\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23613D7-0BBC-4CEC-BBC8-E5419C4514BA}|EventTicketing.Core\\EventTicketing.Core.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.core\\services\\ieventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D23613D7-0BBC-4CEC-BBC8-E5419C4514BA}|EventTicketing.Core\\EventTicketing.Core.csproj|solutionrelative:eventticketing.core\\services\\ieventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7B72630-1B11-4BDF-A533-67965D231979}|EventTicketing.Api\\EventTicketing.Api.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7B72630-1B11-4BDF-A533-67965D231979}|EventTicketing.Api\\EventTicketing.Api.csproj|solutionrelative:eventticketing.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94F2693D-D89F-4292-8048-1249FEE9CB5A}|EventTicketing.Tests\\EventTicketing.Tests.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.tests\\helper\\inmemoryappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94F2693D-D89F-4292-8048-1249FEE9CB5A}|EventTicketing.Tests\\EventTicketing.Tests.csproj|solutionrelative:eventticketing.tests\\helper\\inmemoryappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94F2693D-D89F-4292-8048-1249FEE9CB5A}|EventTicketing.Tests\\EventTicketing.Tests.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.tests\\helper\\fakedbcontexttransaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94F2693D-D89F-4292-8048-1249FEE9CB5A}|EventTicketing.Tests\\EventTicketing.Tests.csproj|solutionrelative:eventticketing.tests\\helper\\fakedbcontexttransaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94F2693D-D89F-4292-8048-1249FEE9CB5A}|EventTicketing.Tests\\EventTicketing.Tests.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.tests\\eventticketing.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{94F2693D-D89F-4292-8048-1249FEE9CB5A}|EventTicketing.Tests\\EventTicketing.Tests.csproj|solutionrelative:eventticketing.tests\\eventticketing.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23613D7-0BBC-4CEC-BBC8-E5419C4514BA}|EventTicketing.Core\\EventTicketing.Core.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.core\\models\\waitinglistentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D23613D7-0BBC-4CEC-BBC8-E5419C4514BA}|EventTicketing.Core\\EventTicketing.Core.csproj|solutionrelative:eventticketing.core\\models\\waitinglistentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23613D7-0BBC-4CEC-BBC8-E5419C4514BA}|EventTicketing.Core\\EventTicketing.Core.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.core\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D23613D7-0BBC-4CEC-BBC8-E5419C4514BA}|EventTicketing.Core\\EventTicketing.Core.csproj|solutionrelative:eventticketing.core\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7B72630-1B11-4BDF-A533-67965D231979}|EventTicketing.Api\\EventTicketing.Api.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7B72630-1B11-4BDF-A533-67965D231979}|EventTicketing.Api\\EventTicketing.Api.csproj|solutionrelative:eventticketing.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7B72630-1B11-4BDF-A533-67965D231979}|EventTicketing.Api\\EventTicketing.Api.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.api\\eventticketing.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D7B72630-1B11-4BDF-A533-67965D231979}|EventTicketing.Api\\EventTicketing.Api.csproj|solutionrelative:eventticketing.api\\eventticketing.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7B72630-1B11-4BDF-A533-67965D231979}|EventTicketing.Api\\EventTicketing.Api.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.api\\extensions\\jwtconfigurationextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7B72630-1B11-4BDF-A533-67965D231979}|EventTicketing.Api\\EventTicketing.Api.csproj|solutionrelative:eventticketing.api\\extensions\\jwtconfigurationextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7B72630-1B11-4BDF-A533-67965D231979}|EventTicketing.Api\\EventTicketing.Api.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.api\\extensions\\swaggerconfigurationextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7B72630-1B11-4BDF-A533-67965D231979}|EventTicketing.Api\\EventTicketing.Api.csproj|solutionrelative:eventticketing.api\\extensions\\swaggerconfigurationextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7B72630-1B11-4BDF-A533-67965D231979}|EventTicketing.Api\\EventTicketing.Api.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D7B72630-1B11-4BDF-A533-67965D231979}|EventTicketing.Api\\EventTicketing.Api.csproj|solutionrelative:eventticketing.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7B72630-1B11-4BDF-A533-67965D231979}|EventTicketing.Api\\EventTicketing.Api.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D7B72630-1B11-4BDF-A533-67965D231979}|EventTicketing.Api\\EventTicketing.Api.csproj|solutionrelative:eventticketing.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23613D7-0BBC-4CEC-BBC8-E5419C4514BA}|EventTicketing.Core\\EventTicketing.Core.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.core\\models\\dtos\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D23613D7-0BBC-4CEC-BBC8-E5419C4514BA}|EventTicketing.Core\\EventTicketing.Core.csproj|solutionrelative:eventticketing.core\\models\\dtos\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23613D7-0BBC-4CEC-BBC8-E5419C4514BA}|EventTicketing.Core\\EventTicketing.Core.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.core\\models\\dtos\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D23613D7-0BBC-4CEC-BBC8-E5419C4514BA}|EventTicketing.Core\\EventTicketing.Core.csproj|solutionrelative:eventticketing.core\\models\\dtos\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23613D7-0BBC-4CEC-BBC8-E5419C4514BA}|EventTicketing.Core\\EventTicketing.Core.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.core\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D23613D7-0BBC-4CEC-BBC8-E5419C4514BA}|EventTicketing.Core\\EventTicketing.Core.csproj|solutionrelative:eventticketing.core\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23613D7-0BBC-4CEC-BBC8-E5419C4514BA}|EventTicketing.Core\\EventTicketing.Core.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.core\\models\\dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D23613D7-0BBC-4CEC-BBC8-E5419C4514BA}|EventTicketing.Core\\EventTicketing.Core.csproj|solutionrelative:eventticketing.core\\models\\dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23613D7-0BBC-4CEC-BBC8-E5419C4514BA}|EventTicketing.Core\\EventTicketing.Core.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.core\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D23613D7-0BBC-4CEC-BBC8-E5419C4514BA}|EventTicketing.Core\\EventTicketing.Core.csproj|solutionrelative:eventticketing.core\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7B72630-1B11-4BDF-A533-67965D231979}|EventTicketing.Api\\EventTicketing.Api.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.api\\extensions\\databaseconfigurationextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7B72630-1B11-4BDF-A533-67965D231979}|EventTicketing.Api\\EventTicketing.Api.csproj|solutionrelative:eventticketing.api\\extensions\\databaseconfigurationextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23613D7-0BBC-4CEC-BBC8-E5419C4514BA}|EventTicketing.Core\\EventTicketing.Core.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.core\\services\\iapplicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D23613D7-0BBC-4CEC-BBC8-E5419C4514BA}|EventTicketing.Core\\EventTicketing.Core.csproj|solutionrelative:eventticketing.core\\services\\iapplicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4B9B7A-1536-433D-8CA3-B614808F3282}|EventTicketing.Infrastructure\\EventTicketing.Infrastructure.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.infrastructure\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4B9B7A-1536-433D-8CA3-B614808F3282}|EventTicketing.Infrastructure\\EventTicketing.Infrastructure.csproj|solutionrelative:eventticketing.infrastructure\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4B9B7A-1536-433D-8CA3-B614808F3282}|EventTicketing.Infrastructure\\EventTicketing.Infrastructure.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.infrastructure\\factories\\applicationdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4B9B7A-1536-433D-8CA3-B614808F3282}|EventTicketing.Infrastructure\\EventTicketing.Infrastructure.csproj|solutionrelative:eventticketing.infrastructure\\factories\\applicationdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4B9B7A-1536-433D-8CA3-B614808F3282}|EventTicketing.Infrastructure\\EventTicketing.Infrastructure.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.infrastructure\\eventticketing.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2C4B9B7A-1536-433D-8CA3-B614808F3282}|EventTicketing.Infrastructure\\EventTicketing.Infrastructure.csproj|solutionrelative:eventticketing.infrastructure\\eventticketing.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23613D7-0BBC-4CEC-BBC8-E5419C4514BA}|EventTicketing.Core\\EventTicketing.Core.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.core\\eventticketing.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D23613D7-0BBC-4CEC-BBC8-E5419C4514BA}|EventTicketing.Core\\EventTicketing.Core.csproj|solutionrelative:eventticketing.core\\eventticketing.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23613D7-0BBC-4CEC-BBC8-E5419C4514BA}|EventTicketing.Core\\EventTicketing.Core.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.core\\models\\dtos\\waitinguserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D23613D7-0BBC-4CEC-BBC8-E5419C4514BA}|EventTicketing.Core\\EventTicketing.Core.csproj|solutionrelative:eventticketing.core\\models\\dtos\\waitinguserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7B72630-1B11-4BDF-A533-67965D231979}|EventTicketing.Api\\EventTicketing.Api.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7B72630-1B11-4BDF-A533-67965D231979}|EventTicketing.Api\\EventTicketing.Api.csproj|solutionrelative:eventticketing.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4B9B7A-1536-433D-8CA3-B614808F3282}|EventTicketing.Infrastructure\\EventTicketing.Infrastructure.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.infrastructure\\seed\\databaseseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4B9B7A-1536-433D-8CA3-B614808F3282}|EventTicketing.Infrastructure\\EventTicketing.Infrastructure.csproj|solutionrelative:eventticketing.infrastructure\\seed\\databaseseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D23613D7-0BBC-4CEC-BBC8-E5419C4514BA}|EventTicketing.Core\\EventTicketing.Core.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.core\\models\\evententity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D23613D7-0BBC-4CEC-BBC8-E5419C4514BA}|EventTicketing.Core\\EventTicketing.Core.csproj|solutionrelative:eventticketing.core\\models\\evententity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C4B9B7A-1536-433D-8CA3-B614808F3282}|EventTicketing.Infrastructure\\EventTicketing.Infrastructure.csproj|c:\\users\\sdsdstaff\\source\\repos\\eventticketing\\eventticketing.infrastructure\\migrations\\20251020221239_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C4B9B7A-1536-433D-8CA3-B614808F3282}|EventTicketing.Infrastructure\\EventTicketing.Infrastructure.csproj|solutionrelative:eventticketing.infrastructure\\migrations\\20251020221239_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EventsController.cs",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Api\\Controllers\\EventsController.cs",
+              "RelativeDocumentMoniker": "EventTicketing.Api\\Controllers\\EventsController.cs",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Api\\Controllers\\EventsController.cs",
+              "RelativeToolTip": "EventTicketing.Api\\Controllers\\EventsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T15:45:09.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EventService.cs",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Core\\Services\\EventService.cs",
+              "RelativeDocumentMoniker": "EventTicketing.Core\\Services\\EventService.cs",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Core\\Services\\EventService.cs",
+              "RelativeToolTip": "EventTicketing.Core\\Services\\EventService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T14:47:21.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserInfoLoggingMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Api\\Middleware\\UserInfoLoggingMiddleware.cs",
+              "RelativeDocumentMoniker": "EventTicketing.Api\\Middleware\\UserInfoLoggingMiddleware.cs",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Api\\Middleware\\UserInfoLoggingMiddleware.cs",
+              "RelativeToolTip": "EventTicketing.Api\\Middleware\\UserInfoLoggingMiddleware.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAIAxwBoAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T20:15:49.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Tests\\Helper\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "EventTicketing.Tests\\Helper\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Tests\\Helper\\ApplicationDbContext.cs",
+              "RelativeToolTip": "EventTicketing.Tests\\Helper\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwA4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T14:52:07.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EventServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Tests\\EventServiceTests.cs",
+              "RelativeDocumentMoniker": "EventTicketing.Tests\\EventServiceTests.cs",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Tests\\EventServiceTests.cs",
+              "RelativeToolTip": "EventTicketing.Tests\\EventServiceTests.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAADwv4EAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T16:22:45.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Tests\\AuthServiceTests.cs",
+              "RelativeDocumentMoniker": "EventTicketing.Tests\\AuthServiceTests.cs",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Tests\\AuthServiceTests.cs",
+              "RelativeToolTip": "EventTicketing.Tests\\AuthServiceTests.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T15:46:14.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "InitializeEventRequest.cs",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Core\\Models\\DTOs\\InitializeEventRequest.cs",
+              "RelativeDocumentMoniker": "EventTicketing.Core\\Models\\DTOs\\InitializeEventRequest.cs",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Core\\Models\\DTOs\\InitializeEventRequest.cs",
+              "RelativeToolTip": "EventTicketing.Core\\Models\\DTOs\\InitializeEventRequest.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAEwC4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T15:31:02.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Core\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "EventTicketing.Core\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Core\\Models\\Order.cs",
+              "RelativeToolTip": "EventTicketing.Core\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T21:01:14.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IEventService.cs",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Core\\Services\\IEventService.cs",
+              "RelativeDocumentMoniker": "EventTicketing.Core\\Services\\IEventService.cs",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Core\\Services\\IEventService.cs",
+              "RelativeToolTip": "EventTicketing.Core\\Services\\IEventService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T14:46:02.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CorrelationIdMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Api\\Middleware\\CorrelationIdMiddleware.cs",
+              "RelativeDocumentMoniker": "EventTicketing.Api\\Middleware\\CorrelationIdMiddleware.cs",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Api\\Middleware\\CorrelationIdMiddleware.cs",
+              "RelativeToolTip": "EventTicketing.Api\\Middleware\\CorrelationIdMiddleware.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAEwB4AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T20:15:09.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FakeDbContextTransaction.cs",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Tests\\Helper\\FakeDbContextTransaction.cs",
+              "RelativeDocumentMoniker": "EventTicketing.Tests\\Helper\\FakeDbContextTransaction.cs",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Tests\\Helper\\FakeDbContextTransaction.cs",
+              "RelativeToolTip": "EventTicketing.Tests\\Helper\\FakeDbContextTransaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T14:41:49.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Api\\Program.cs",
+              "RelativeDocumentMoniker": "EventTicketing.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Api\\Program.cs",
+              "RelativeToolTip": "EventTicketing.Api\\Program.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAAwFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T16:03:30.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EventTicketing.Tests.csproj",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Tests\\EventTicketing.Tests.csproj",
+              "RelativeDocumentMoniker": "EventTicketing.Tests\\EventTicketing.Tests.csproj",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Tests\\EventTicketing.Tests.csproj",
+              "RelativeToolTip": "EventTicketing.Tests\\EventTicketing.Tests.csproj",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-21T11:37:05.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "InMemoryAppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Tests\\Helper\\InMemoryAppDbContext.cs",
+              "RelativeDocumentMoniker": "EventTicketing.Tests\\Helper\\InMemoryAppDbContext.cs",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Tests\\Helper\\InMemoryAppDbContext.cs",
+              "RelativeToolTip": "EventTicketing.Tests\\Helper\\InMemoryAppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T14:42:43.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "WaitingListEntry.cs",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Core\\Models\\WaitingListEntry.cs",
+              "RelativeDocumentMoniker": "EventTicketing.Core\\Models\\WaitingListEntry.cs",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Core\\Models\\WaitingListEntry.cs",
+              "RelativeToolTip": "EventTicketing.Core\\Models\\WaitingListEntry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T15:45:38.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Core\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "EventTicketing.Core\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Core\\Services\\AuthService.cs",
+              "RelativeToolTip": "EventTicketing.Core\\Services\\AuthService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAowE8AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T08:19:58.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "EventTicketing.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "EventTicketing.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T16:36:16.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SwaggerConfigurationExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Api\\Extensions\\SwaggerConfigurationExtensions.cs",
+              "RelativeDocumentMoniker": "EventTicketing.Api\\Extensions\\SwaggerConfigurationExtensions.cs",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Api\\Extensions\\SwaggerConfigurationExtensions.cs",
+              "RelativeToolTip": "EventTicketing.Api\\Extensions\\SwaggerConfigurationExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T16:44:13.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAJcTAAAAAAAAAAAtwKoTAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-10-21T08:42:59.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EventTicketing.Api.csproj",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Api\\EventTicketing.Api.csproj",
+              "RelativeDocumentMoniker": "EventTicketing.Api\\EventTicketing.Api.csproj",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Api\\EventTicketing.Api.csproj",
+              "RelativeToolTip": "EventTicketing.Api\\EventTicketing.Api.csproj",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAowBYAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-19T15:43:06.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "JwtConfigurationExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Api\\Extensions\\JwtConfigurationExtensions.cs",
+              "RelativeDocumentMoniker": "EventTicketing.Api\\Extensions\\JwtConfigurationExtensions.cs",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Api\\Extensions\\JwtConfigurationExtensions.cs",
+              "RelativeToolTip": "EventTicketing.Api\\Extensions\\JwtConfigurationExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T16:39:30.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "EventTicketing.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "EventTicketing.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAcAAAAAAAAAAADwvxkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-20T22:09:33.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AuthResponse.cs",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Core\\Models\\DTOs\\AuthResponse.cs",
+              "RelativeDocumentMoniker": "EventTicketing.Core\\Models\\DTOs\\AuthResponse.cs",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Core\\Models\\DTOs\\AuthResponse.cs",
+              "RelativeToolTip": "EventTicketing.Core\\Models\\DTOs\\AuthResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T16:22:17.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "EventTicketing.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Api\\appsettings.json",
+              "RelativeToolTip": "EventTicketing.Api\\appsettings.json",
+              "ViewState": "AgIAACQAAAAAAAAAAADwv0AAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-20T17:34:18.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Core\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "EventTicketing.Core\\Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Core\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "EventTicketing.Core\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T16:06:36.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Core\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "EventTicketing.Core\\Services\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Core\\Services\\IAuthService.cs",
+              "RelativeToolTip": "EventTicketing.Core\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T16:24:51.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Core\\Models\\DTOs\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "EventTicketing.Core\\Models\\DTOs\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Core\\Models\\DTOs\\LoginRequest.cs",
+              "RelativeToolTip": "EventTicketing.Core\\Models\\DTOs\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T16:21:26.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "RegisterRequest.cs",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Core\\Models\\DTOs\\RegisterRequest.cs",
+              "RelativeDocumentMoniker": "EventTicketing.Core\\Models\\DTOs\\RegisterRequest.cs",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Core\\Models\\DTOs\\RegisterRequest.cs",
+              "RelativeToolTip": "EventTicketing.Core\\Models\\DTOs\\RegisterRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T16:20:30.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DatabaseConfigurationExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Api\\Extensions\\DatabaseConfigurationExtensions.cs",
+              "RelativeDocumentMoniker": "EventTicketing.Api\\Extensions\\DatabaseConfigurationExtensions.cs",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Api\\Extensions\\DatabaseConfigurationExtensions.cs",
+              "RelativeToolTip": "EventTicketing.Api\\Extensions\\DatabaseConfigurationExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T17:40:05.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Core\\Services\\IApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "EventTicketing.Core\\Services\\IApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Core\\Services\\IApplicationDbContext.cs",
+              "RelativeToolTip": "EventTicketing.Core\\Services\\IApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T15:01:25.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "20251020221239_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Infrastructure\\Migrations\\20251020221239_InitialCreate.cs",
+              "RelativeDocumentMoniker": "EventTicketing.Infrastructure\\Migrations\\20251020221239_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Infrastructure\\Migrations\\20251020221239_InitialCreate.cs",
+              "RelativeToolTip": "EventTicketing.Infrastructure\\Migrations\\20251020221239_InitialCreate.cs",
+              "ViewState": "AgIAACMBAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T22:12:39.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Infrastructure\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "EventTicketing.Infrastructure\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Infrastructure\\ApplicationDbContext.cs",
+              "RelativeToolTip": "EventTicketing.Infrastructure\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T16:55:47.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "EventTicketing.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Infrastructure\\EventTicketing.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "EventTicketing.Infrastructure\\EventTicketing.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Infrastructure\\EventTicketing.Infrastructure.csproj",
+              "RelativeToolTip": "EventTicketing.Infrastructure\\EventTicketing.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-19T14:51:41.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ApplicationDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Infrastructure\\Factories\\ApplicationDbContextFactory.cs",
+              "RelativeDocumentMoniker": "EventTicketing.Infrastructure\\Factories\\ApplicationDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Infrastructure\\Factories\\ApplicationDbContextFactory.cs",
+              "RelativeToolTip": "EventTicketing.Infrastructure\\Factories\\ApplicationDbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T22:11:24.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "EventTicketing.Core.csproj",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Core\\EventTicketing.Core.csproj",
+              "RelativeDocumentMoniker": "EventTicketing.Core\\EventTicketing.Core.csproj",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Core\\EventTicketing.Core.csproj",
+              "RelativeToolTip": "EventTicketing.Core\\EventTicketing.Core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-18T16:55:45.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "WaitingUserDto.cs",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Core\\Models\\DTOs\\WaitingUserDto.cs",
+              "RelativeDocumentMoniker": "EventTicketing.Core\\Models\\DTOs\\WaitingUserDto.cs",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Core\\Models\\DTOs\\WaitingUserDto.cs",
+              "RelativeToolTip": "EventTicketing.Core\\Models\\DTOs\\WaitingUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T20:53:06.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Api\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "EventTicketing.Api\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Api\\WeatherForecast.cs",
+              "RelativeToolTip": "EventTicketing.Api\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T20:00:17.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "DatabaseSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Infrastructure\\Seed\\DatabaseSeeder.cs",
+              "RelativeDocumentMoniker": "EventTicketing.Infrastructure\\Seed\\DatabaseSeeder.cs",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Infrastructure\\Seed\\DatabaseSeeder.cs",
+              "RelativeToolTip": "EventTicketing.Infrastructure\\Seed\\DatabaseSeeder.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAjwFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T19:57:05.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "EventEntity.cs",
+              "DocumentMoniker": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Core\\Models\\EventEntity.cs",
+              "RelativeDocumentMoniker": "EventTicketing.Core\\Models\\EventEntity.cs",
+              "ToolTip": "C:\\Users\\SDSDSTAFF\\source\\repos\\EventTicketing\\EventTicketing.Core\\Models\\EventEntity.cs",
+              "RelativeToolTip": "EventTicketing.Core\\Models\\EventEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T15:45:40.186Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
